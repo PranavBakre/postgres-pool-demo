@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+scene=${1:?pass the scene name}
+[[ $scene =~ ^[0-9]{2}-[a-z0-9-]+$ && -f scenes/$scene.py ]] || exit 2
+export PYTHONPATH=.
+docker compose build app
+python3 "scenes/$scene.py" "${@:2}"
