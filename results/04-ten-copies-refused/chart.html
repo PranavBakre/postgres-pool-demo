@@ -5,7 +5,7 @@
 <title>04-ten-copies-refused · 500 requests/s</title>
 <style>
 :root {
-  --ink:#102639; --rule:#c9d5df; --drain:#eef2f6;
+  --ink:#102639; --rule:#c9d5df;
   --p50:#006667; --p99:#b33613; --space:8px;
 }
 body { margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
@@ -13,6 +13,7 @@ body { margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
 h1 { font-size:24px; margin:0 }
 p { margin:var(--space) 0 }
 strong { margin-right:var(--space) }
+.legend { white-space:nowrap }
 figure { margin:calc(3 * var(--space)) 0; display:grid; grid-template-columns:auto 1fr;
   gap:var(--space) }
 aside,footer { display:flex; justify-content:space-between }
@@ -21,22 +22,22 @@ footer { grid-column:2 }
 svg { width:100%; height:clamp(240px,45vh,480px) }
 </style>
 <h1>04-ten-copies-refused · 500 requests/s</h1>
-<p>HTTP latency in ms · <strong style="color:var(--p50)">p50</strong>
-<strong style="color:var(--p99)">p99</strong></p>
+<p>HTTP latency in ms · <span class="legend"><strong style="color:var(--p50)">p50</strong>
+<strong style="color:var(--p99)">p99</strong></span></p>
 <figure>
-<aside><span>252</span><span>189</span><span>126</span><span>63</span><span>0</span></aside>
+<aside><span>212</span><span>159</span><span>106</span><span>53</span><span>0</span></aside>
 <svg role="img" aria-label="Latency per second" viewBox="0 0 1000 400" preserveAspectRatio="none">
 <line x2="100%" y1="0%" y2="0%" stroke="var(--rule)"/>
 <line x2="100%" y1="25%" y2="25%" stroke="var(--rule)"/>
 <line x2="100%" y1="50%" y2="50%" stroke="var(--rule)"/>
 <line x2="100%" y1="75%" y2="75%" stroke="var(--rule)"/>
 <line x2="100%" y1="100%" y2="100%" stroke="var(--rule)"/>
-<path d="M16.13,5.17 L48.39,58.65 L80.65,59.19 L112.90,58.48 L145.16,49.78 L177.42,58.22 L209.68,55.33 L241.94,55.29 L274.19,61.89 L306.45,61.41 L338.71,57.95 L370.97,54.68 L403.23,56.52 L435.48,57.26 L467.74,59.18 L500.00,59.70 L532.26,59.06 L564.52,60.87 L596.77,59.59 L629.03,62.34 L661.29,60.98 L693.55,59.01 L725.81,62.78 L758.06,54.77 L790.32,60.00 L822.58,63.94 L854.84,52.81 L887.10,61.55 L919.35,60.73 L951.61,61.09 L983.87,66.14" stroke="var(--p99)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
-<path d="M16.13,64.20 L48.39,66.38 L80.65,64.88 L112.90,65.17 L145.16,66.71 L177.42,66.15 L209.68,65.58 L241.94,67.29 L274.19,67.29 L306.45,66.98 L338.71,64.96 L370.97,64.90 L403.23,65.76 L435.48,66.21 L467.74,66.53 L500.00,66.48 L532.26,66.49 L564.52,66.81 L596.77,66.38 L629.03,66.53 L661.29,66.99 L693.55,67.59 L725.81,66.85 L758.06,67.18 L790.32,67.20 L822.58,67.36 L854.84,67.03 L887.10,66.68 L919.35,67.25 L951.61,67.49 L983.87,68.06" stroke="var(--p50)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<path d="M16.67,5.02 L50.00,8.05 L83.33,8.44 L116.67,7.00 L150.00,8.81 L183.33,7.20 L216.67,9.08 L250.00,9.02 L283.33,7.65 L316.67,8.83 L350.00,8.63 L383.33,8.43 L416.67,7.93 L450.00,9.05 L483.33,5.50 L516.67,7.58 L550.00,9.22 L583.33,8.98 L616.67,8.63 L650.00,8.89 L683.33,9.12 L716.67,8.90 L750.00,6.36 L783.33,8.87 L816.67,9.24 L850.00,8.85 L883.33,9.10 L916.67,8.72 L950.00,8.91 L983.33,9.30" stroke="var(--p99)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<path d="M16.67,10.62 L50.00,10.81 L83.33,10.88 L116.67,10.72 L150.00,10.85 L183.33,10.64 L216.67,10.93 L250.00,10.93 L283.33,10.80 L316.67,10.87 L350.00,10.85 L383.33,10.85 L416.67,10.88 L450.00,10.63 L483.33,10.81 L516.67,10.87 L550.00,10.86 L583.33,10.98 L616.67,10.97 L650.00,10.90 L683.33,11.03 L716.67,10.94 L750.00,11.06 L783.33,11.04 L816.67,11.04 L850.00,10.88 L883.33,10.95 L916.67,10.92 L950.00,10.95 L983.33,10.98" stroke="var(--p50)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
 </svg>
-<footer><span>0</span><span>7.8</span><span>15.5</span><span>23.2</span><span>31</span></footer>
+<footer><span>0</span><span>7.5</span><span>15</span><span>22.5</span><span>30</span></footer>
 </figure>
-<p>Seconds from load start. Each point groups successful responses by completion time.</p>
-<p>k6 dropped 0 arrivals. 0 requests were unfinished.
-HTTP errors came to 11,062.</p>
+<p>Seconds after warm-up. Each point groups successful responses by completion time.</p>
+<p>k6 dropped 0 arrivals. 27 requests were unfinished.
+HTTP errors in the window: 11,056.</p>
 </html>

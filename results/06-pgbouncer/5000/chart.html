@@ -5,7 +5,7 @@
 <title>06-pgbouncer · 5000 requests/s</title>
 <style>
 :root {
-  --ink:#102639; --rule:#c9d5df; --drain:#eef2f6;
+  --ink:#102639; --rule:#c9d5df;
   --p50:#006667; --p99:#b33613; --space:8px;
 }
 body { margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
@@ -13,6 +13,7 @@ body { margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
 h1 { font-size:24px; margin:0 }
 p { margin:var(--space) 0 }
 strong { margin-right:var(--space) }
+.legend { white-space:nowrap }
 figure { margin:calc(3 * var(--space)) 0; display:grid; grid-template-columns:auto 1fr;
   gap:var(--space) }
 aside,footer { display:flex; justify-content:space-between }
@@ -21,23 +22,22 @@ footer { grid-column:2 }
 svg { width:100%; height:clamp(240px,45vh,480px) }
 </style>
 <h1>06-pgbouncer · 5000 requests/s</h1>
-<p>HTTP latency in ms · <strong style="color:var(--p50)">p50</strong>
-<strong style="color:var(--p99)">p99</strong></p>
+<p>HTTP latency in ms · <span class="legend"><strong style="color:var(--p50)">p50</strong>
+<strong style="color:var(--p99)">p99</strong></span></p>
 <figure>
-<aside><span>5,996</span><span>4,497</span><span>2,998</span><span>1,499</span><span>0</span></aside>
+<aside><span>256</span><span>192</span><span>128</span><span>64</span><span>0</span></aside>
 <svg role="img" aria-label="Latency per second" viewBox="0 0 1000 400" preserveAspectRatio="none">
-<rect x="92.3076923076923%" width="100%" height="100%" fill="var(--drain)"/>
 <line x2="100%" y1="0%" y2="0%" stroke="var(--rule)"/>
 <line x2="100%" y1="25%" y2="25%" stroke="var(--rule)"/>
 <line x2="100%" y1="50%" y2="50%" stroke="var(--rule)"/>
 <line x2="100%" y1="75%" y2="75%" stroke="var(--rule)"/>
 <line x2="100%" y1="100%" y2="100%" stroke="var(--rule)"/>
-<path d="M7.69,338.31 L23.08,278.24 L38.46,217.17 L53.85,159.40 L69.23,102.37 L84.62,46.12 L100.00,0.15 L115.38,9.67 L130.77,13.86 L146.15,23.28 L161.54,23.37 L176.92,26.57 L192.31,32.95 L207.69,32.35 L223.08,30.26 L238.46,27.33 L253.85,22.44 L269.23,24.02 L284.62,23.92 L300.00,19.57 L315.38,26.56 L330.77,37.79 L346.15,40.28 L361.54,33.64 L376.92,38.77 L392.31,33.12 L407.69,29.81 L423.08,27.23 L438.46,23.76 L453.85,29.72 L469.23,37.38 L484.62,47.07 L500.00,50.30 L515.38,53.35 L530.77,59.31 L546.15,55.43 L561.54,53.35 L576.92,51.26 L592.31,50.28 L607.69,51.74 L623.08,52.90 L638.46,57.62 L653.85,59.49 L669.23,52.80 L684.62,53.41 L700.00,54.94 L715.38,54.39 L730.77,52.46 L746.15,51.91 L761.54,58.87 L776.92,60.30 L792.31,58.79 L807.69,54.95 L823.08,35.20 L838.46,41.85 L853.85,50.00 L869.23,57.23 L884.62,67.15 L900.00,100.86 L915.38,104.88 L930.77,106.71 L946.15,108.59 L961.54,110.07 L976.92,106.88 L992.31,102.57" stroke="var(--p99)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
-<path d="M7.69,354.03 L23.08,308.14 L38.46,247.55 L53.85,183.67 L69.23,133.51 L84.62,76.37 L100.00,22.05 L115.38,20.87 L130.77,26.30 L146.15,31.98 L161.54,34.86 L176.92,39.38 L192.31,43.41 L207.69,43.57 L223.08,42.48 L238.46,36.67 L253.85,32.59 L269.23,33.76 L284.62,34.05 L300.00,31.70 L315.38,42.51 L330.77,50.91 L346.15,53.45 L361.54,45.35 L376.92,51.81 L392.31,46.78 L407.69,38.78 L423.08,36.91 L438.46,38.20 L453.85,40.24 L469.23,52.86 L484.62,57.63 L500.00,60.68 L515.38,68.80 L530.77,67.86 L546.15,65.04 L561.54,62.69 L576.92,59.89 L592.31,58.35 L607.69,59.83 L623.08,63.52 L638.46,66.32 L653.85,70.18 L669.23,66.96 L684.62,63.49 L700.00,63.17 L715.38,62.41 L730.77,62.37 L746.15,67.60 L761.54,68.47 L776.92,71.09 L792.31,68.97 L807.69,66.26 L823.08,49.76 L838.46,53.02 L853.85,60.69 L869.23,69.69 L884.62,86.25 L900.00,110.84 L915.38,112.96 L930.77,117.54 L946.15,118.00 L961.54,117.94 L976.92,117.95 L992.31,111.67" stroke="var(--p50)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<path d="M8.33,1.64 L25.00,68.00 L41.67,63.17 L58.33,68.69 L75.00,68.44 L91.67,69.03 L108.33,68.17 L125.00,68.02 L141.67,53.91 L158.33,65.10 L175.00,64.58 L191.67,67.71 L208.33,67.32 L225.00,67.03 L241.67,68.50 L258.33,64.44 L275.00,64.06 L291.67,63.09 L308.33,68.33 L325.00,68.49 L341.67,65.80 L358.33,68.26 L375.00,63.37 L391.67,52.95 L408.33,66.02 L425.00,66.82 L441.67,64.78 L458.33,67.02 L475.00,68.63 L491.67,68.14 L508.33,66.45 L525.00,43.48 L541.67,68.62 L558.33,65.25 L575.00,67.95 L591.67,46.29 L608.33,72.27 L625.00,71.86 L641.67,69.58 L658.33,72.73 L675.00,72.15 L691.67,71.26 L708.33,72.38 L725.00,72.50 L741.67,72.43 L758.33,72.80 L775.00,44.81 L791.67,72.74 L808.33,72.49 L825.00,72.67 L841.67,72.50 L858.33,72.81 L875.00,72.98 L891.67,72.74 L908.33,59.21 L925.00,72.19 L941.67,72.72 L958.33,72.30 L975.00,72.36 L991.67,72.66" stroke="var(--p99)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<path d="M8.33,67.61 L25.00,76.35 L41.67,75.44 L58.33,76.30 L75.00,76.05 L91.67,76.55 L108.33,75.94 L125.00,75.78 L141.67,73.78 L158.33,75.58 L175.00,74.05 L191.67,75.67 L208.33,75.73 L225.00,75.46 L241.67,76.59 L258.33,75.87 L275.00,76.26 L291.67,73.33 L308.33,75.90 L325.00,76.14 L341.67,75.48 L358.33,76.53 L375.00,75.51 L391.67,72.36 L408.33,75.99 L425.00,75.39 L441.67,75.64 L458.33,74.53 L475.00,76.57 L491.67,76.54 L508.33,75.99 L525.00,72.87 L541.67,75.93 L558.33,75.73 L575.00,75.14 L591.67,77.58 L608.33,78.18 L625.00,78.09 L641.67,77.93 L658.33,78.32 L675.00,77.95 L691.67,77.76 L708.33,78.07 L725.00,78.13 L741.67,78.01 L758.33,78.22 L775.00,77.73 L791.67,78.05 L808.33,78.07 L825.00,78.19 L841.67,77.99 L858.33,78.26 L875.00,78.20 L891.67,78.02 L908.33,77.86 L925.00,77.96 L941.67,78.09 L958.33,77.82 L975.00,77.97 L991.67,78.03" stroke="var(--p50)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
 </svg>
-<footer><span>0</span><span>16.2</span><span>32.5</span><span>48.8</span><span>65</span></footer>
+<footer><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></footer>
 </figure>
-<p>Seconds from load start. Each point groups successful responses by completion time. Shading shows the drain after 60 s.</p>
-<p>k6 dropped 262,282 arrivals. 0 requests were unfinished.
-HTTP errors came to 0.</p>
+<p>Seconds after warm-up. Each point groups successful responses by completion time.</p>
+<p>k6 dropped 0 arrivals. 1,036 requests were unfinished.
+HTTP errors in the window: 0.</p>
 </html>

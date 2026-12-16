@@ -1,15 +1,15 @@
 {
   "leak": {
     "original": {
-      "pid": 114,
+      "pid": 107,
       "timeout": "0",
-      "elapsed_ms": 60002.833992,
+      "elapsed_ms": 60001.48935,
       "error": null
     },
     "other": {
-      "pid": 113,
+      "pid": 106,
       "timeout": "2s",
-      "elapsed_ms": 2001.6273090000002,
+      "elapsed_ms": 2001.459451,
       "error": "canceling statement due to statement timeout",
       "code": "57014"
     },
@@ -17,16 +17,16 @@
   },
   "local": {
     "original": {
-      "pid": 527,
+      "pid": 523,
       "timeout": "2s",
-      "elapsed_ms": 2001.5147240000001,
+      "elapsed_ms": 2001.9044589999999,
       "error": "canceling statement due to statement timeout",
       "code": "57014"
     },
     "other": {
-      "pid": 526,
+      "pid": 522,
       "timeout": "2s",
-      "elapsed_ms": 2002.1054880000002,
+      "elapsed_ms": 2002.280388,
       "error": "canceling statement due to statement timeout",
       "code": "57014"
     },
@@ -34,16 +34,16 @@
   },
   "role": {
     "original": {
-      "pid": 562,
+      "pid": 558,
       "timeout": "2s",
-      "elapsed_ms": 2002.262074,
+      "elapsed_ms": 2001.446609,
       "error": "canceling statement due to statement timeout",
       "code": "57014"
     },
     "other": {
-      "pid": 561,
+      "pid": 557,
       "timeout": "2s",
-      "elapsed_ms": 2002.1977630000001,
+      "elapsed_ms": 2001.5217690000002,
       "error": "canceling statement due to statement timeout",
       "code": "57014"
     },

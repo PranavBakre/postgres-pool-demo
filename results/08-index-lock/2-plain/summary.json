@@ -1,0 +1,20 @@
+{
+  "mode": "plain",
+  "start": 1797417331302,
+  "end": 1797417351601,
+  "round": 2,
+  "duration_ms": 20299,
+  "submitted": 1010,
+  "completed": 1,
+  "p50_ms": 10224,
+  "p99_ms": 20082,
+  "max_ms": 20280,
+  "worst_pool_ms": 0,
+  "waits": {
+    "WalSync": 1,
+    "relation": 11362
+  },
+  "worst_waits": {
+    "relation": 1899
+  }
+}

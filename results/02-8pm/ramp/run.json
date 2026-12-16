@@ -8,12 +8,24 @@
   "proxy": false,
   "max_connections": 100,
   "reserved": 3,
-  "snapshot_ms": 1797415273246,
-  "activity": {
-    "idle in transaction": 20
+  "warmup_seconds": 10,
+  "open_queue": true,
+  "db_cpus": "0-31,48-79",
+  "client_cpus": "32-47,80-95",
+  "epoch_ms": 1797416707348,
+  "active": {
+    "mean": 0.5666666666666667,
+    "median": 0.0,
+    "max": 3
   },
-  "during": "1184|6.647741467905394|SELECT sum(amount) FROM orders WHERE customer = $1",
-  "calls": 5755,
-  "mean_ms": 6.560661772545612,
-  "query": "SELECT sum(amount) FROM orders WHERE customer = $1"
+  "idle_in_transaction": {
+    "mean": 19.166666666666668,
+    "median": 20.0,
+    "max": 20
+  },
+  "calls": 5784,
+  "total_exec_ms": 29602.334462999992,
+  "mean_ms": 5.117969305497924,
+  "observer_ms": 59996,
+  "query_concurrency": 0.49340513472564823
 }

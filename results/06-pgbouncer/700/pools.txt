@@ -1,2 +1,0 @@
-pgbouncer|pgbouncer|1|0|0|0|0|0|0|0|0|0|0|0|0|statement|
-postgres|app|30|470|0|0|30|0|0|0|0|0|0|0|893004|transaction|

@@ -5,3 +5,4 @@ Table "public.users"
  duplicate | boolean |           |          | false
 Indexes:
     "broken" UNIQUE, btree (email) WHERE duplicate INVALID
+    "by_email" btree (email)

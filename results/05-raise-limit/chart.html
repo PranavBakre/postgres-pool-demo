@@ -5,7 +5,7 @@
 <title>05-raise-limit · 500 requests/s</title>
 <style>
 :root {
-  --ink:#102639; --rule:#c9d5df; --drain:#eef2f6;
+  --ink:#102639; --rule:#c9d5df;
   --p50:#006667; --p99:#b33613; --space:8px;
 }
 body { margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
@@ -13,6 +13,7 @@ body { margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
 h1 { font-size:24px; margin:0 }
 p { margin:var(--space) 0 }
 strong { margin-right:var(--space) }
+.legend { white-space:nowrap }
 figure { margin:calc(3 * var(--space)) 0; display:grid; grid-template-columns:auto 1fr;
   gap:var(--space) }
 aside,footer { display:flex; justify-content:space-between }
@@ -21,22 +22,22 @@ footer { grid-column:2 }
 svg { width:100%; height:clamp(240px,45vh,480px) }
 </style>
 <h1>05-raise-limit · 500 requests/s</h1>
-<p>HTTP latency in ms · <strong style="color:var(--p50)">p50</strong>
-<strong style="color:var(--p99)">p99</strong></p>
+<p>HTTP latency in ms · <span class="legend"><strong style="color:var(--p50)">p50</strong>
+<strong style="color:var(--p99)">p99</strong></span></p>
 <figure>
-<aside><span>704</span><span>528</span><span>352</span><span>176</span><span>0</span></aside>
+<aside><span>212</span><span>159</span><span>106</span><span>53</span><span>0</span></aside>
 <svg role="img" aria-label="Latency per second" viewBox="0 0 1000 400" preserveAspectRatio="none">
 <line x2="100%" y1="0%" y2="0%" stroke="var(--rule)"/>
 <line x2="100%" y1="25%" y2="25%" stroke="var(--rule)"/>
 <line x2="100%" y1="50%" y2="50%" stroke="var(--rule)"/>
 <line x2="100%" y1="75%" y2="75%" stroke="var(--rule)"/>
 <line x2="100%" y1="100%" y2="100%" stroke="var(--rule)"/>
-<path d="M16.13,109.81 L48.39,1.18 L80.65,140.39 L112.90,269.60 L145.16,268.32 L177.42,202.76 L209.68,129.02 L241.94,261.52 L274.19,264.04 L306.45,269.05 L338.71,225.71 L370.97,210.84 L403.23,250.81 L435.48,256.73 L467.74,264.06 L500.00,192.82 L532.26,177.75 L564.52,271.98 L596.77,267.60 L629.03,226.53 L661.29,201.42 L693.55,268.08 L725.81,266.50 L758.06,271.62 L790.32,253.94 L822.58,274.92 L854.84,271.66 L887.10,274.53 L919.35,273.79 L951.61,225.89 L983.87,142.14" stroke="var(--p99)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
-<path d="M16.13,225.75 L48.39,188.40 L80.65,252.69 L112.90,278.45 L145.16,278.08 L177.42,276.87 L209.68,232.27 L241.94,277.94 L274.19,278.25 L306.45,278.89 L338.71,279.10 L370.97,264.76 L403.23,274.53 L435.48,277.52 L467.74,277.53 L500.00,270.03 L532.26,274.36 L564.52,278.77 L596.77,277.85 L629.03,277.13 L661.29,271.33 L693.55,277.83 L725.81,278.55 L758.06,279.21 L790.32,279.62 L822.58,279.59 L854.84,279.84 L887.10,279.41 L919.35,279.58 L951.61,278.79 L983.87,238.85" stroke="var(--p50)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<path d="M16.67,5.57 L50.00,8.15 L83.33,8.43 L116.67,8.60 L150.00,9.06 L183.33,9.12 L216.67,8.65 L250.00,8.92 L283.33,8.60 L316.67,7.41 L350.00,6.27 L383.33,6.28 L416.67,8.40 L450.00,8.92 L483.33,9.12 L516.67,9.11 L550.00,7.85 L583.33,9.45 L616.67,9.41 L650.00,9.14 L683.33,9.28 L716.67,8.72 L750.00,9.46 L783.33,9.08 L816.67,8.30 L850.00,9.20 L883.33,9.45 L916.67,8.80 L950.00,9.25 L983.33,9.33" stroke="var(--p99)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<path d="M16.67,10.75 L50.00,11.05 L83.33,10.97 L116.67,10.98 L150.00,11.13 L183.33,11.00 L216.67,11.02 L250.00,11.13 L283.33,10.99 L316.67,10.91 L350.00,10.85 L383.33,10.90 L416.67,11.15 L450.00,11.12 L483.33,11.18 L516.67,11.19 L550.00,11.26 L583.33,11.27 L616.67,11.35 L650.00,11.32 L683.33,11.26 L716.67,11.38 L750.00,11.34 L783.33,11.28 L816.67,11.28 L850.00,11.23 L883.33,11.33 L916.67,11.22 L950.00,11.28 L983.33,11.13" stroke="var(--p50)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
 </svg>
-<footer><span>0</span><span>7.8</span><span>15.5</span><span>23.2</span><span>31</span></footer>
+<footer><span>0</span><span>7.5</span><span>15</span><span>22.5</span><span>30</span></footer>
 </figure>
-<p>Seconds from load start. Each point groups successful responses by completion time.</p>
-<p>k6 dropped 0 arrivals. 0 requests were unfinished.
-HTTP errors came to 0.</p>
+<p>Seconds after warm-up. Each point groups successful responses by completion time.</p>
+<p>k6 dropped 0 arrivals. 103 requests were unfinished.
+HTTP errors in the window: 0.</p>
 </html>

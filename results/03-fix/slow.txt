@@ -1,3 +1,0 @@
-db-1  | 2026-12-16 09:51:58.918 UTC [120] LOG:  duration: 125.130 ms  execute <unnamed>: SELECT sum(amount) FROM orders WHERE customer = $1
-db-1  | 2026-12-16 09:51:58.921 UTC [132] LOG:  duration: 103.996 ms  execute <unnamed>: SELECT sum(amount) FROM orders WHERE customer = $1
-db-1  | 2026-12-16 09:51:58.921 UTC [134] LOG:  duration: 122.527 ms  execute <unnamed>: SELECT sum(amount) FROM orders WHERE customer = $1

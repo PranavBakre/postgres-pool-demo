@@ -16,8 +16,6 @@ db-1  | selecting default time zone ... Etc/UTC
 db-1  | creating configuration files ... ok
 db-1  | running bootstrap script ... ok
 db-1  | performing post-bootstrap initialization ... ok
-db-1  | initdb: warning: enabling "trust" authentication for local connections
-db-1  | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
 db-1  | syncing data to disk ... ok
 db-1  |
 db-1  |
@@ -25,49 +23,51 @@ db-1  | Success. You can now start the database server using:
 db-1  |
 db-1  |     pg_ctl -D /var/lib/postgresql/data -l logfile start
 db-1  |
-db-1  | waiting for server to start....2026-12-16 09:57:49.435 UTC [54] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
-db-1  | 2026-12-16 09:57:49.438 UTC [54] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
-db-1  | 2026-12-16 09:57:49.447 UTC [57] LOG:  database system was shut down at 2026-12-16 09:57:49 UTC
-db-1  | 2026-12-16 09:57:49.455 UTC [54] LOG:  database system is ready to accept connections
+db-1  | initdb: warning: enabling "trust" authentication for local connections
+db-1  | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+db-1  | waiting for server to start....2026-12-16 10:31:14.506 UTC [48] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+db-1  | 2026-12-16 10:31:14.508 UTC [48] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1  | 2026-12-16 10:31:14.514 UTC [51] LOG:  database system was shut down at 2026-12-16 10:31:14 UTC
+db-1  | 2026-12-16 10:31:14.519 UTC [48] LOG:  database system is ready to accept connections
 db-1  |  done
 db-1  | server started
 db-1  |
 db-1  | /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/seed.sql
 db-1  | CREATE EXTENSION
 db-1  | CREATE ROLE
-db-1  | SELECT 65000
+db-1  | SELECT 99000
 db-1  | ANALYZE
 db-1  | GRANT
 db-1  | CREATE TABLE
 db-1  | GRANT
 db-1  |
 db-1  |
-db-1  | waiting for server to shut down....2026-12-16 09:57:49.730 UTC [54] LOG:  received fast shutdown request
-db-1  | 2026-12-16 09:57:49.734 UTC [54] LOG:  aborting any active transactions
-db-1  | 2026-12-16 09:57:49.737 UTC [54] LOG:  background worker "logical replication launcher" (PID 60) exited with exit code 1
-db-1  | 2026-12-16 09:57:49.737 UTC [55] LOG:  shutting down
-db-1  | 2026-12-16 09:57:49.740 UTC [55] LOG:  checkpoint starting: shutdown immediate
-db-1  | 2026-12-16 09:57:49.775 UTC [55] LOG:  checkpoint complete: wrote 459 buffers (2.8%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.020 s, total=0.038 s; sync files=70, longest=0.006 s, average=0.001 s; distance=5114 kB, estimate=5114 kB; lsn=0/1A00050, redo lsn=0/1A00050
-db-1  | 2026-12-16 09:57:49.786 UTC [54] LOG:  database system is shut down
+db-1  | waiting for server to shut down....2026-12-16 10:31:14.763 UTC [48] LOG:  received fast shutdown request
+db-1  | 2026-12-16 10:31:14.765 UTC [48] LOG:  aborting any active transactions
+db-1  | 2026-12-16 10:31:14.767 UTC [48] LOG:  background worker "logical replication launcher" (PID 54) exited with exit code 1
+db-1  | 2026-12-16 10:31:14.768 UTC [49] LOG:  shutting down
+db-1  | 2026-12-16 10:31:14.769 UTC [49] LOG:  checkpoint starting: shutdown immediate
+db-1  | 2026-12-16 10:31:14.788 UTC [49] LOG:  checkpoint complete: wrote 643 buffers (3.9%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.007 s, total=0.020 s; sync files=70, longest=0.002 s, average=0.001 s; distance=7511 kB, estimate=7511 kB; lsn=0/1C576B0, redo lsn=0/1C576B0
+db-1  | 2026-12-16 10:31:14.797 UTC [48] LOG:  database system is shut down
 db-1  |  done
 db-1  | server stopped
 db-1  |
 db-1  | PostgreSQL init process complete; ready for start up.
 db-1  |
-db-1  | 2026-12-16 09:57:49.866 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
-db-1  | 2026-12-16 09:57:49.867 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
-db-1  | 2026-12-16 09:57:49.867 UTC [1] LOG:  listening on IPv6 address "::", port 5432
-db-1  | 2026-12-16 09:57:49.872 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
-db-1  | 2026-12-16 09:57:49.879 UTC [70] LOG:  database system was shut down at 2026-12-16 09:57:49 UTC
-db-1  | 2026-12-16 09:57:49.887 UTC [1] LOG:  database system is ready to accept connections
-db-1  | 2026-12-16 09:57:55.471 UTC [113] ERROR:  canceling statement due to statement timeout
-db-1  | 2026-12-16 09:57:55.471 UTC [113] STATEMENT:  SELECT pg_sleep(60)
-db-1  | 2026-12-16 09:58:53.472 UTC [114] LOG:  duration: 60001.590 ms  statement: SELECT pg_sleep(60)
-db-1  | 2026-12-16 09:58:56.356 UTC [527] ERROR:  canceling statement due to statement timeout
-db-1  | 2026-12-16 09:58:56.356 UTC [527] STATEMENT:  SELECT pg_sleep(60)
-db-1  | 2026-12-16 09:58:56.356 UTC [526] ERROR:  canceling statement due to statement timeout
-db-1  | 2026-12-16 09:58:56.356 UTC [526] STATEMENT:  SELECT pg_sleep(60)
-db-1  | 2026-12-16 09:58:59.455 UTC [562] ERROR:  canceling statement due to statement timeout
-db-1  | 2026-12-16 09:58:59.455 UTC [562] STATEMENT:  SELECT pg_sleep(60)
-db-1  | 2026-12-16 09:58:59.455 UTC [561] ERROR:  canceling statement due to statement timeout
-db-1  | 2026-12-16 09:58:59.455 UTC [561] STATEMENT:  SELECT pg_sleep(60)
+db-1  | 2026-12-16 10:31:14.889 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+db-1  | 2026-12-16 10:31:14.889 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1  | 2026-12-16 10:31:14.889 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1  | 2026-12-16 10:31:14.893 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1  | 2026-12-16 10:31:14.897 UTC [70] LOG:  database system was shut down at 2026-12-16 10:31:14 UTC
+db-1  | 2026-12-16 10:31:14.915 UTC [1] LOG:  database system is ready to accept connections
+db-1  | 2026-12-16 10:31:19.865 UTC [106] ERROR:  canceling statement due to statement timeout
+db-1  | 2026-12-16 10:31:19.865 UTC [106] STATEMENT:  SELECT pg_sleep(60)
+db-1  | 2026-12-16 10:32:17.865 UTC [107] LOG:  duration: 60000.650 ms  statement: SELECT pg_sleep(60)
+db-1  | 2026-12-16 10:32:20.562 UTC [523] ERROR:  canceling statement due to statement timeout
+db-1  | 2026-12-16 10:32:20.562 UTC [523] STATEMENT:  SELECT pg_sleep(60)
+db-1  | 2026-12-16 10:32:20.563 UTC [522] ERROR:  canceling statement due to statement timeout
+db-1  | 2026-12-16 10:32:20.563 UTC [522] STATEMENT:  SELECT pg_sleep(60)
+db-1  | 2026-12-16 10:32:23.342 UTC [558] ERROR:  canceling statement due to statement timeout
+db-1  | 2026-12-16 10:32:23.342 UTC [558] STATEMENT:  SELECT pg_sleep(60)
+db-1  | 2026-12-16 10:32:23.342 UTC [557] ERROR:  canceling statement due to statement timeout
+db-1  | 2026-12-16 10:32:23.342 UTC [557] STATEMENT:  SELECT pg_sleep(60)

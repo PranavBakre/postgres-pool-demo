@@ -1,1 +1,1 @@
-{"original":{"pid":114,"timeout":"0","elapsed_ms":60002.833992,"error":null},"other":{"pid":113,"timeout":"2s","elapsed_ms":2001.6273090000002,"error":"canceling statement due to statement timeout","code":"57014"},"after":"0"}
+{"original":{"pid":107,"timeout":"0","elapsed_ms":60001.48935,"error":null},"other":{"pid":106,"timeout":"2s","elapsed_ms":2001.459451,"error":"canceling statement due to statement timeout","code":"57014"},"after":"0"}

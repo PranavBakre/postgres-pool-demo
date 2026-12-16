@@ -1,0 +1,21 @@
+{
+  "mode": "plain",
+  "start": 1797417188741,
+  "end": 1797417209043,
+  "round": 1,
+  "duration_ms": 20302,
+  "submitted": 1010,
+  "completed": 0,
+  "p50_ms": 10238,
+  "p99_ms": 20089,
+  "max_ms": 20287,
+  "worst_pool_ms": 0,
+  "waits": {
+    "relation": 11370,
+    "no_wait": 7
+  },
+  "worst_waits": {
+    "relation": 1900,
+    "no_wait": 1
+  }
+}
