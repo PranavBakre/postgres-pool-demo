@@ -1,0 +1,65 @@
+name: pool-demo
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: disposable
+    command:
+      - postgres
+      - -c
+      - shared_preload_libraries=pg_stat_statements
+      - -c
+      - log_min_duration_statement=100
+      - -c
+      - max_connections=${LIMIT:-100}
+    volumes:
+      - ./seed.sql:/docker-entrypoint-initdb.d/seed.sql:ro
+      - data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]
+      interval: 1s
+      retries: 40
+  proxy:
+    image: edoburu/pgbouncer@sha256:bc8b7853f9f0b488bd2c5c68d9c83f0466f6e874b7a8e027298e9cffb4f44e3a
+    environment:
+      DB_HOST: db
+      DB_USER: app
+      DB_PASSWORD: disposable
+      DB_NAME: postgres
+      AUTH_TYPE: plain
+      ADMIN_USERS: app
+      POOL_MODE: transaction
+      DEFAULT_POOL_SIZE: 30
+      MAX_CLIENT_CONN: 1200
+  app:
+    ulimits:
+      nofile: 65536
+    build: .
+    image: pool-demo-node
+    environment:
+      PGHOST: ${ROUTE:-db}
+      PGUSER: app
+      PGDATABASE: postgres
+      PGPASSWORD: disposable
+      POOL_SIZE: ${POOL_SIZE:-20}
+      HOLD_DURING_PAYMENT: ${HOLD_DURING_PAYMENT:-true}
+      WARM: ${WARM:-false}
+      TTL_MS: ${TTL_MS:-86400000}
+    volumes:
+      - ./src:/demo/src:ro
+  payments:
+    image: pool-demo-node
+    command: node src/payments.mjs
+    environment:
+      PAYMENT_MS: ${PAYMENT_MS:-200}
+      TTL_MS: ${TTL_MS:-86400000}
+    volumes:
+      - ./src:/demo/src:ro
+  load:
+    ulimits:
+      nofile: 65536
+    image: grafana/k6
+    volumes:
+      - ./load.js:/load.js:ro
+volumes:
+  data:
