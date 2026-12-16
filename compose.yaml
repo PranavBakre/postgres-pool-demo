@@ -1,6 +1,7 @@
 name: pool-demo
 services:
   db:
+    cpuset: ${DB_CPUS:-}
     image: postgres:17
     environment:
       POSTGRES_PASSWORD: disposable
@@ -20,6 +21,7 @@ services:
       interval: 1s
       retries: 40
   proxy:
+    cpuset: ${CLIENT_CPUS:-}
     image: edoburu/pgbouncer@sha256:bc8b7853f9f0b488bd2c5c68d9c83f0466f6e874b7a8e027298e9cffb4f44e3a
     environment:
       DB_HOST: db
@@ -29,9 +31,10 @@ services:
       AUTH_TYPE: plain
       ADMIN_USERS: app
       POOL_MODE: transaction
-      DEFAULT_POOL_SIZE: 30
+      DEFAULT_POOL_SIZE: ${SERVER_POOL:-50}
       MAX_CLIENT_CONN: 1200
   app:
+    cpuset: ${CLIENT_CPUS:-}
     ulimits:
       nofile: 65536
     build: .
@@ -48,6 +51,7 @@ services:
     volumes:
       - ./src:/demo/src:ro
   payments:
+    cpuset: ${CLIENT_CPUS:-}
     image: pool-demo-node
     command: node src/payments.mjs
     environment:
@@ -56,6 +60,7 @@ services:
     volumes:
       - ./src:/demo/src:ro
   load:
+    cpuset: ${CLIENT_CPUS:-}
     ulimits:
       nofile: 65536
     image: grafana/k6

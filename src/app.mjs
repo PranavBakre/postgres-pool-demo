@@ -16,8 +16,21 @@ function payment() {
   })
 }
 
-async function orders() {
+let epoch
+const samples = new Map()
+
+function logSecond(second) {
+  const remaining = epoch + (second + 1) * 1000 - Date.now()
+  if (remaining > 0) return setTimeout(logSecond, remaining, second)
+  const sample = samples.get(second) ?? { count: 0, sum: 0 }
+  console.log('sample', second, pool.waitingCount, pool.totalCount, sample.count, sample.sum)
+  samples.delete(second)
+  setTimeout(logSecond, epoch + (second + 2) * 1000 - Date.now(), second + 1)
+}
+
+async function orders(measuring) {
   const client = await pool.connect()
+  const checkout = performance.now()
   let committed = false
   try {
     await client.query('BEGIN')
@@ -27,6 +40,14 @@ async function orders() {
     committed = true
   } finally {
     client.release(!committed)
+    if (measuring) {
+      const elapsed = performance.now() - checkout
+      const second = Math.floor((Date.now() - epoch) / 1000)
+      const sample = samples.get(second) ?? { count: 0, sum: 0 }
+      sample.count++
+      sample.sum += elapsed
+      samples.set(second, sample)
+    }
   }
   if (!hold) await payment()
 }
@@ -41,12 +62,15 @@ if (warm) {
   partial = pool.totalCount < max
 }
 
-setInterval(() => console.log('sample', Date.now(), pool.waitingCount, pool.totalCount), 1000)
 http.createServer(async (req, res) => {
   if (req.url !== '/orders') return res.writeHead(404).end()
+  if (!epoch && req.headers['x-window']) {
+    epoch = Number(req.headers['x-window'])
+    setTimeout(logSecond, epoch + 1000 - Date.now(), 0)
+  }
   if (partial && !pool.idleCount) return res.writeHead(503).end('pool warmup failed')
   try {
-    await orders()
+    await orders(req.headers['x-phase'] === 'measured')
     res.end('ok')
   } catch (error) {
     console.error(error.code, error.message)

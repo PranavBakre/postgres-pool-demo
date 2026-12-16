@@ -9,13 +9,10 @@ def render(out, title=None):
         rows = list(csv.DictReader(stream))
     title = title or (out.name if out.parent.name == "results" else out.parent.name)
     rate = ("100 to " if data["ramp"] else "") + str(data["rate"])
-    seconds = data["seconds"]
-    span = max(len(rows), seconds)
+    span = data["seconds"]
     high = max(float(r["p99_ms"]) for r in rows if r["successes"] != "0")
     top = max(4, 4 * int(high / 4 + 1))
     svg = []
-    if span > seconds + 1:
-        svg.append(f'<rect x="{seconds/span*100}%" width="100%" height="100%" fill="var(--drain)"/>')
     for i in range(5):
         svg.append(f'<line x2="100%" y1="{25*i}%" y2="{25*i}%" stroke="var(--rule)"/>')
     for series in ("p99", "p50"):
@@ -34,7 +31,6 @@ def render(out, title=None):
                    'fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>')
     labels = "".join(f"<span>{top*i//4:,}</span>" for i in range(4, -1, -1))
     ticks = "".join(f"<span>{round(i*span/4, 1):g}</span>" for i in range(5))
-    note = f" Shading shows the drain after {seconds} s." if span > seconds + 1 else ""
     (out / "chart.html").write_text(f"""<!doctype html>
 <html lang="en">
 <meta charset="utf-8">
@@ -42,7 +38,7 @@ def render(out, title=None):
 <title>{title} · {rate} requests/s</title>
 <style>
 :root {{
-  --ink:#102639; --rule:#c9d5df; --drain:#eef2f6;
+  --ink:#102639; --rule:#c9d5df;
   --p50:#006667; --p99:#b33613; --space:8px;
 }}
 body {{ margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
@@ -50,6 +46,7 @@ body {{ margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
 h1 {{ font-size:24px; margin:0 }}
 p {{ margin:var(--space) 0 }}
 strong {{ margin-right:var(--space) }}
+.legend {{ white-space:nowrap }}
 figure {{ margin:calc(3 * var(--space)) 0; display:grid; grid-template-columns:auto 1fr;
   gap:var(--space) }}
 aside,footer {{ display:flex; justify-content:space-between }}
@@ -58,8 +55,8 @@ footer {{ grid-column:2 }}
 svg {{ width:100%; height:clamp(240px,45vh,480px) }}
 </style>
 <h1>{title} · {rate} requests/s</h1>
-<p>HTTP latency in ms · <strong style="color:var(--p50)">p50</strong>
-<strong style="color:var(--p99)">p99</strong></p>
+<p>HTTP latency in ms · <span class="legend"><strong style="color:var(--p50)">p50</strong>
+<strong style="color:var(--p99)">p99</strong></span></p>
 <figure>
 <aside>{labels}</aside>
 <svg role="img" aria-label="Latency per second" viewBox="0 0 1000 400" preserveAspectRatio="none">
@@ -67,14 +64,13 @@ svg {{ width:100%; height:clamp(240px,45vh,480px) }}
 </svg>
 <footer>{ticks}</footer>
 </figure>
-<p>Seconds from load start. Each point groups successful responses by completion time.{note}</p>
+<p>Seconds after warm-up. Each point groups successful responses by completion time.</p>
 <p>k6 dropped {data['dropped']:,} arrivals. {data.get('unfinished', 0):,} requests were unfinished.
-HTTP errors came to {data['errors']:,}.</p>
+HTTP errors in the window: {data['errors']:,}.</p>
 </html>
 """)
 
 
 if __name__ == "__main__":
-    for path in Path("results").rglob("timeline.csv"):
-        if not path.parent.name.startswith("08-"):
-            render(path.parent)
+    for path in Path("results").rglob("run.json"):
+        render(path.parent)

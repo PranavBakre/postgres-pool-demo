@@ -1,31 +1,38 @@
 import pg from 'pg'
 import { setTimeout as wait } from 'node:timers/promises'
 
+const mode = process.argv[2]
 const ddl = new pg.Client()
-const writers = new pg.Pool({ max: 6 })
+const monitor = new pg.Client()
+const writers = new pg.Pool({ max: 6, application_name: 'signup' })
 await ddl.connect()
+await monitor.connect()
 const attempts = []
-const builds = []
-let sequence = 0
+const samples = []
+let running = true
 
-async function signup(mode) {
+async function signup(id) {
   const start = Date.now()
-  const email = 'new' + (++sequence) + '@example.org'
-  await writers.query('INSERT INTO users(email) VALUES ($1)', [email])
-  return { mode, start, end: Date.now() }
+  const client = await writers.connect()
+  const checkout = Date.now()
+  try {
+    await client.query('INSERT INTO users(email) VALUES ($1)', ['new' + id + '@example.org'])
+    return { start, checkout, end: Date.now(), pid: client.processID }
+  } finally {
+    client.release()
+  }
 }
 
-for (const mode of ['plain', 'concurrent']) {
-  const writer = setInterval(() => attempts.push(signup(mode)), 20)
-  await wait(1000)
-  const keyword = mode === 'plain' ? '' : 'CONCURRENTLY'
-  const start = Date.now()
-  await ddl.query(`CREATE INDEX ${keyword} by_email ON users(email)`)
-  builds.push({ mode, start, end: Date.now() })
-  await wait(1000)
-  clearInterval(writer)
-  await Promise.all(attempts)
-  await ddl.query('DROP INDEX by_email')
+async function sampleWriters() {
+  while (running) {
+    const { rows } = await monitor.query(`
+      SELECT floor(extract(epoch FROM statement_timestamp())*1000)::bigint AS ms,
+             pid, wait_event_type, wait_event
+      FROM pg_stat_activity
+      WHERE application_name='signup' AND state='active'`)
+    samples.push(...rows)
+    await wait(10)
+  }
 }
 
 async function expectError(query) {
@@ -37,10 +44,26 @@ async function expectError(query) {
   throw Error('unexpected success')
 }
 
-await ddl.query('BEGIN')
-const inside = await expectError('CREATE INDEX CONCURRENTLY bad ON users(email)')
-await ddl.query('ROLLBACK')
-const invalid = await expectError('CREATE UNIQUE INDEX CONCURRENTLY broken ON users(email) WHERE duplicate')
-console.log(JSON.stringify({ builds, inside, invalid, attempts: await Promise.all(attempts) }))
+const sampling = sampleWriters()
+const writer = setInterval(() => attempts.push(signup(attempts.length)), 20)
+await wait(1000)
+const keyword = mode === 'plain' ? '' : 'CONCURRENTLY'
+const start = Date.now()
+await ddl.query(`CREATE INDEX ${keyword} by_email ON users(email)`)
+const end = Date.now()
+await wait(1000)
+clearInterval(writer)
+const inserts = await Promise.all(attempts)
+running = false
+await sampling
+const result = { mode, start, end, inserts, samples }
+if (process.argv[3] === 'errors') {
+  await ddl.query('BEGIN')
+  result.inside = await expectError('CREATE INDEX CONCURRENTLY bad ON users(email)')
+  await ddl.query('ROLLBACK')
+  result.invalid = await expectError('CREATE UNIQUE INDEX CONCURRENTLY broken ON users(email) WHERE duplicate')
+}
+console.log(JSON.stringify(result))
 await writers.end()
+await monitor.end()
 await ddl.end()

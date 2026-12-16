@@ -1,18 +1,18 @@
+import csv
 import json
 import os
 import shutil
 import subprocess as sp
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
+from statistics import mean, median
 
 scene = Path(sys.argv[0]).stem
 root = Path("results") / scene
 compose = ["docker", "compose"]
-states = """SELECT state,count(*) FROM pg_stat_activity
-            WHERE usename='app' GROUP BY state ORDER BY state"""
-statement = """SELECT calls,mean_exec_time,query FROM pg_stat_statements
-               WHERE query LIKE 'SELECT sum(amount) FROM orders%'"""
 
 
 def call(*args, **kwargs):
@@ -54,7 +54,8 @@ def start(copies=1, hold=False, proxy=False, limit=100, ttl=86400000):
                 time.sleep(.25)
         else:
             raise RuntimeError("proxy failed")
-    call("up", "-d", "--scale", f"app={copies}", "payments", "app")
+    call("up", "-d", "--scale", f"app={copies}", "--scale", f"payments={4 if copies > 1 else 1}",
+         "payments", "app")
     for _ in range(100):
         if call("logs", "--no-color", "app").count("ready ") == copies:
             return
@@ -76,72 +77,137 @@ def memory(out):
                 docker_stats=stats)
 
 
+def sleep_until(ms):
+    time.sleep(max(0, ms / 1000 - time.time()))
+
+
+def observer(out, epoch, seconds):
+    query = """SELECT floor(extract(epoch from clock_timestamp())*1000)::bigint,
+        pg_backend_pid(), count(*) FILTER (WHERE state='active'),
+        count(*) FILTER (WHERE state='idle in transaction'),
+        count(*) FILTER (WHERE state='idle'), count(*),
+        (SELECT coalesce(sum(calls),0) FROM pg_stat_statements
+           WHERE query LIKE 'SELECT sum(amount) FROM orders%'),
+        (SELECT coalesce(sum(total_exec_time),0) FROM pg_stat_statements
+           WHERE query LIKE 'SELECT sum(amount) FROM orders%')
+        FROM pg_stat_activity WHERE usename='app'"""
+    rows = []
+    with sp.Popen([*compose, "exec", "-T", "db", "psql", "-U", "postgres", "-XqAt",
+                   "-v", "ON_ERROR_STOP=1"], stdin=sp.PIPE, stdout=sp.PIPE, text=True) as proc:
+        try:
+            for second in range(seconds+1):
+                # Vary the phase to avoid sampling the same point in a regular arrival cycle.
+                offset = (second * 17) % 50 if second < seconds else 0
+                sleep_until(epoch + second*1000 + offset)
+                proc.stdin.write(query + ";\n")
+                proc.stdin.flush()
+                rows.append(proc.stdout.readline().strip().split("|"))
+        finally:
+            proc.stdin.close()
+    with (out / "activity.csv").open("w") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(["ms", "pid", "active", "idle_in_transaction", "idle", "clients",
+                         "calls", "total_exec_ms"])
+        writer.writerows(rows)
+    assert len({r[1] for r in rows}) == 1
+    info = {}
+    for index, state in [(2, "active"), (3, "idle_in_transaction")]:
+        values = [int(row[index]) for row in rows[:-1]]
+        info[state] = dict(mean=mean(values), median=median(values), max=max(values))
+    calls = int(rows[-1][6]) - int(rows[0][6])
+    total = float(rows[-1][7]) - float(rows[0][7])
+    elapsed = int(rows[-1][0]) - int(rows[0][0])
+    info.update(calls=calls, total_exec_ms=total, mean_ms=total/calls,
+                observer_ms=elapsed, query_concurrency=total/elapsed)
+    return info
+
+
+def snapshot(out, proxy, limit):
+    info = {}
+    if scene.startswith("04"):
+        states = "SELECT state,count(*) FROM pg_stat_activity WHERE usename='app' GROUP BY state"
+        info["before_probe"] = sql(states)
+        probe = sp.run([*compose, "exec", "-T", "-e", "PGPASSWORD=disposable", "db",
+                        "psql", "-U", "app", "-h", "db", "-d", "postgres", "-c", "SELECT 1"],
+                       capture_output=True, text=True)
+        info["probe"] = probe.stderr.strip().split("FATAL:")[-1].strip()
+        info["after_probe"] = sql(states)
+    if limit == 600:
+        info.update(memory(out))
+    if proxy:
+        for name in ["pools", "servers"]:
+            rows = sql("SHOW " + name.upper(), True)
+            (out / f"{name}.txt").write_text(rows + "\n")
+            if name == "servers":
+                info["servers"] = len(rows.splitlines())
+        ids = sp.check_output(["docker", "ps", "-q", "--filter",
+                               "label=com.docker.compose.project=pool-demo"], text=True)
+        with (out / "cpu.txt").open("w") as log:
+            for _ in range(5):
+                sp.run(["docker", "stats", "--no-stream", "--format",
+                        "{{.Name}} {{.CPUPerc}}", *ids.split()], stdout=log, check=True)
+                time.sleep(3)
+    return info
+
+
+def load(out, info):
+    warm = info["warmup_seconds"]
+    settings = dict(RATE=info["rate"], VUS=info["vus"], SECONDS_RUN=info["seconds"],
+                    WARM_SECONDS=warm, RAMP="yes" if info["ramp"] else "no",
+                    OPEN="yes" if info["open_queue"] else "no")
+    args = [arg for key, value in settings.items() for arg in ("-e", f"{key}={value}")]
+    command = [*compose, "run", "--rm", "-T", "load", "run", "-q", "--log-format", "raw",
+               *args, "/load.js"]
+    with (out / "requests.txt").open("w") as raw, (out / "k6.json").open("w") as totals:
+        with sp.Popen(command, stdout=totals, stderr=raw) as proc, ThreadPoolExecutor() as workers:
+            with (out / "requests.txt").open() as stream:
+                while proc.poll() is None:
+                    line = stream.readline()
+                    if line.startswith("warmup,"):
+                        break
+                    time.sleep(.05)
+                else:
+                    raise RuntimeError(raw.name)
+            epoch = int(line.split(",")[1]) + warm*1000
+            info["epoch_ms"] = epoch
+            samples = workers.submit(observer, out, epoch, info["seconds"])
+            sleep_until(epoch + 10000)
+            info.update(snapshot(out, info["proxy"], info["max_connections"]))
+            info.update(samples.result())
+            if proc.wait():
+                raise RuntimeError(raw.name)
+
+
 def run_load(rate, seconds=60, hold=False, copies=1, proxy=False, limit=100,
              variant="", ramp=False, full_arrivals=False):
     from chart import render
     from report import summarize
     target = root / variant
-    out = Path(".runs") / scene / (variant or "single")
+    out = Path(".runs") / "load" / scene / (variant or "single")
     out.mkdir(parents=True, exist_ok=True)
     start(copies, hold, proxy, limit)
-    vus = 3000 if rate > 500 or (rate == 500 and hold) else min(500, rate * 3)
+    vus = 4000 if rate > 500 else min(500, rate * 3)
     if full_arrivals:
         vus = 15000 if ramp else 26500
     info = dict(rate=rate, seconds=seconds, ramp=ramp, vus=vus, copies=copies,
                 hold=hold, proxy=proxy, max_connections=int(sql("SHOW max_connections")),
-                reserved=int(sql("SHOW superuser_reserved_connections")))
-    sql("SELECT pg_stat_statements_reset()")
-    with (out / "requests.txt").open("w") as raw, (out / "k6.json").open("w") as totals:
-        proc = sp.Popen([*compose, "run", "--rm", "-T", "load", "run", "-q",
-                         "--log-format", "raw", "-e", f"RATE={rate}", "-e", f"VUS={vus}",
-                         "-e", f"SECONDS_RUN={seconds}", "-e", "RAMP=" + ("yes" if ramp else "no"),
-                         "-e", "OPEN=" + ("yes" if full_arrivals else "no"), "/load.js"],
-                        stdout=totals, stderr=raw)
-        while proc.poll() is None:
-            with (out / "requests.txt").open() as stream:
-                if any(line.startswith("start,") or line[:1].isdigit() for line in stream):
-                    break
-            time.sleep(.25)
-        time.sleep(min(seconds // 3, 12))
-        info["snapshot_ms"] = int(time.time()*1000)
-        info["activity"] = dict((s, int(n)) for s, n in
-                                (line.split("|") for line in sql(states).splitlines()))
-        if scene.startswith("04"):
-            probe = sp.run([*compose, "exec", "-T", "-e", "PGPASSWORD=disposable", "db",
-                            "psql", "-U", "app", "-h", "db", "-d", "postgres", "-c", "SELECT 1"],
-                           capture_output=True, text=True)
-            info["probe"] = probe.stderr.strip()
-            info["after_probe"] = sql(states)
-            info["before_clients"] = sum(info["activity"].values())
-            info["after_clients"] = sum(int(row.split("|")[1]) for row in info["after_probe"].splitlines())
-        if limit == 600:
-            info.update(memory(out))
-        if proxy:
-            for name in ["pools", "servers"]:
-                rows = sql("SHOW " + name.upper(), True)
-                (out / f"{name}.txt").write_text(rows + "\n")
-                if name == "servers":
-                    info["servers"] = len(rows.splitlines())
-            ids = sp.check_output(["docker", "ps", "-q", "--filter",
-                                   "label=com.docker.compose.project=pool-demo"], text=True)
-            cpu = sp.check_output(["docker", "stats", "--no-stream", "--format",
-                                   "{{.Name}} {{.CPUPerc}}", *ids.split()], text=True)
-            (out / "cpu.txt").write_text(cpu)
-        info["during"] = sql(statement)
-        if proc.wait():
-            raise RuntimeError(raw.name)
+                reserved=int(sql("SHOW superuser_reserved_connections")),
+                warmup_seconds=10 if full_arrivals else 20, open_queue=full_arrivals,
+                db_cpus=os.getenv("DB_CPUS", ""), client_cpus=os.getenv("CLIENT_CPUS", ""))
+    load(out, info)
+    sleep_until(info["epoch_ms"] + seconds*1000 + 500)
     app = call("logs", "--no-color", "app")
     if copies > 1 and not scene.startswith("04"):
         assert app.count("ready 50") == copies
     (out / "app.txt").write_text(app + "\n")
-    logs = call("logs", "--no-color", "db")
+    logs = call("logs", "--no-color", "db").splitlines()
     if scene.startswith("04"):
-        (out / "refusals.txt").write_text("".join(line+"\n" for line in logs.splitlines()
-                                                   if "FATAL:" in line))
-    (out / "slow.txt").write_text("".join(line+"\n" for line in logs.splitlines()
-                                              if "duration:" in line))
-    calls, mean, query = sql(statement).split("|")
-    info.update(calls=int(calls), mean_ms=float(mean), query=query)
+        (out / "refusals.txt").write_text("".join(line+"\n" for line in logs if "FATAL:" in line))
+    start_time = datetime.fromtimestamp(info["epoch_ms"]/1000, timezone.utc)
+    end_time = datetime.fromtimestamp(info["epoch_ms"]/1000 + seconds, timezone.utc)
+    slow = call("logs", "--no-color", "--since", start_time.isoformat(),
+                "--until", end_time.isoformat(), "db")
+    (out / "slow.txt").write_text("".join(line+"\n" for line in slow.splitlines() if "duration:" in line))
     save(out / "run.json", info)
     summarize(out)
     render(out, scene)
