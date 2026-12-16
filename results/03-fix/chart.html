@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>03-fix · 500 requests/s</title>
+<style>
+:root {
+  --ink:#102639; --rule:#c9d5df; --drain:#eef2f6;
+  --p50:#006667; --p99:#b33613; --space:8px;
+}
+body { margin:0 auto; padding:calc(3 * var(--space)); max-width:960px;
+  font:16px/1.5 system-ui,sans-serif; color:var(--ink); font-variant-numeric:tabular-nums }
+h1 { font-size:24px; margin:0 }
+p { margin:var(--space) 0 }
+strong { margin-right:var(--space) }
+figure { margin:calc(3 * var(--space)) 0; display:grid; grid-template-columns:auto 1fr;
+  gap:var(--space) }
+aside,footer { display:flex; justify-content:space-between }
+aside { flex-direction:column; text-align:right; margin:-12px 0 }
+footer { grid-column:2 }
+svg { width:100%; height:clamp(240px,45vh,480px) }
+</style>
+<h1>03-fix · 500 requests/s</h1>
+<p>HTTP latency in ms · <strong style="color:var(--p50)">p50</strong>
+<strong style="color:var(--p99)">p99</strong></p>
+<figure>
+<aside><span>2,044</span><span>1,533</span><span>1,022</span><span>511</span><span>0</span></aside>
+<svg role="img" aria-label="Latency per second" viewBox="0 0 1000 400" preserveAspectRatio="none">
+<line x2="100%" y1="0%" y2="0%" stroke="var(--rule)"/>
+<line x2="100%" y1="25%" y2="25%" stroke="var(--rule)"/>
+<line x2="100%" y1="50%" y2="50%" stroke="var(--rule)"/>
+<line x2="100%" y1="75%" y2="75%" stroke="var(--rule)"/>
+<line x2="100%" y1="100%" y2="100%" stroke="var(--rule)"/>
+<path d="M8.20,286.59 L24.59,163.76 L40.98,13.19 L57.38,0.11 L73.77,250.98 L90.16,271.88 L106.56,279.40 L122.95,283.56 L139.34,316.69 L155.74,354.13 L172.13,355.31 L188.52,351.30 L204.92,344.46 L221.31,337.73 L237.70,353.29 L254.10,350.49 L270.49,353.23 L286.89,355.57 L303.28,356.76 L319.67,349.18 L336.07,356.47 L352.46,357.05 L368.85,356.25 L385.25,356.58 L401.64,357.56 L418.03,353.25 L434.43,357.01 L450.82,356.58 L467.21,354.71 L483.61,356.34 L500.00,350.98 L516.39,355.81 L532.79,356.77 L549.18,355.91 L565.57,357.25 L581.97,355.39 L598.36,353.63 L614.75,344.46 L631.15,356.81 L647.54,355.99 L663.93,356.35 L680.33,355.18 L696.72,347.76 L713.11,356.05 L729.51,356.99 L745.90,357.53 L762.30,356.55 L778.69,357.42 L795.08,352.74 L811.48,356.64 L827.87,357.18 L844.26,357.31 L860.66,353.48 L877.05,356.65 L893.44,353.04 L909.84,356.21 L926.23,356.81 L942.62,358.04 L959.02,358.34 L975.41,356.31 L991.80,358.52" stroke="var(--p99)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<path d="M8.20,303.39 L24.59,310.51 L40.98,274.21 L57.38,258.63 L73.77,262.25 L90.16,284.77 L106.56,300.53 L122.95,301.28 L139.34,335.96 L155.74,358.01 L172.13,358.21 L188.52,357.53 L204.92,356.73 L221.31,348.36 L237.70,358.26 L254.10,358.02 L270.49,357.71 L286.89,358.27 L303.28,358.53 L319.67,358.38 L336.07,358.53 L352.46,358.62 L368.85,358.54 L385.25,358.63 L401.64,358.62 L418.03,358.71 L434.43,358.65 L450.82,358.42 L467.21,358.50 L483.61,358.23 L500.00,357.23 L516.39,358.19 L532.79,358.50 L549.18,358.34 L565.57,358.44 L581.97,358.07 L598.36,357.67 L614.75,356.93 L631.15,358.40 L647.54,358.37 L663.93,358.32 L680.33,358.26 L696.72,358.46 L713.11,358.58 L729.51,358.56 L745.90,358.59 L762.30,358.69 L778.69,358.73 L795.08,358.80 L811.48,358.70 L827.87,358.68 L844.26,358.75 L860.66,358.36 L877.05,358.44 L893.44,358.36 L909.84,358.40 L926.23,358.81 L942.62,358.99 L959.02,359.07 L975.41,358.96 L991.80,359.13" stroke="var(--p50)" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+</svg>
+<footer><span>0</span><span>15.2</span><span>30.5</span><span>45.8</span><span>61</span></footer>
+</figure>
+<p>Seconds from load start. Each point groups successful responses by completion time.</p>
+<p>k6 dropped 0 arrivals. 0 requests were unfinished.
+HTTP errors came to 0.</p>
+</html>

@@ -1,0 +1,41 @@
+{
+  "rate": 20,
+  "seconds": 60,
+  "ramp": false,
+  "vus": 60,
+  "copies": 1,
+  "hold": true,
+  "proxy": false,
+  "max_connections": 100,
+  "reserved": 3,
+  "snapshot_ms": 1797414447434,
+  "activity": {
+    "idle": 1,
+    "idle in transaction": 4
+  },
+  "during": "255|5.2073863215686265|SELECT sum(amount) FROM orders WHERE customer = $1",
+  "calls": 1201,
+  "mean_ms": 5.016562990008331,
+  "query": "SELECT sum(amount) FROM orders WHERE customer = $1",
+  "requests": 1201,
+  "dropped": 0,
+  "iterations": 1201,
+  "errors": 0,
+  "p50_ms": 208.912509,
+  "p99_ms": 214.050009,
+  "peak_waiting": 0,
+  "epoch_ms": 1797414434985,
+  "completed_in_window": 1196,
+  "success_rps": 19.933333333333334,
+  "started_rps": 20.016666666666666,
+  "started": 1201,
+  "unfinished": 0,
+  "cancelled_after_cutoff": 0,
+  "responses_after_cutoff": 0,
+  "first_above_ms": {
+    "1000": null,
+    "2000": null,
+    "4000": null
+  },
+  "slow_entries": 0
+}

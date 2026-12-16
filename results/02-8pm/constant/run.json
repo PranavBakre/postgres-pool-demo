@@ -1,0 +1,20 @@
+{
+  "rate": 500,
+  "seconds": 60,
+  "ramp": false,
+  "vus": 26500,
+  "copies": 1,
+  "hold": true,
+  "proxy": false,
+  "max_connections": 100,
+  "reserved": 3,
+  "snapshot_ms": 1797415201500,
+  "activity": {
+    "active": 3,
+    "idle in transaction": 17
+  },
+  "during": "1165|7.914486775107279|SELECT sum(amount) FROM orders WHERE customer = $1",
+  "calls": 5666,
+  "mean_ms": 6.9192096073067315,
+  "query": "SELECT sum(amount) FROM orders WHERE customer = $1"
+}
