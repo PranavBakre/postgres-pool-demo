@@ -40,7 +40,7 @@ def start(copies=1, hold=False, proxy=False, limit=100, ttl=86400000):
     root.mkdir(parents=True, exist_ok=True)
     os.environ.update(LIMIT=str(limit), ROUTE="proxy" if proxy else "db",
                       HOLD_DURING_PAYMENT=str(hold).lower(), TTL_MS=str(ttl),
-                      POOL_SIZE="50" if copies > 1 else "20",
+                      POOL_SIZE="20",
                       WARM=str(copies > 1).lower())
     call("down", "-v", "--remove-orphans", "--timeout", "1")
     call("up", "-d", "--wait", "db")
@@ -72,7 +72,7 @@ def memory(out):
     totals = list(zip(*(map(int, line.split()) for line in rows.splitlines())))
     stats = sp.check_output(["docker", "stats", "--no-stream", "--format",
                              "{{.MemUsage}}", call("ps", "-q", "db")], text=True).strip()
-    assert len(set(totals[0])) == len(totals[0]) == 500
+    assert len(set(totals[0])) == len(totals[0]) == 200
     return dict(backends=len(totals[0]), rss_kib=sum(totals[1]), pss_kib=sum(totals[2]),
                 docker_stats=stats)
 
@@ -132,7 +132,7 @@ def snapshot(out, proxy, limit):
                        capture_output=True, text=True)
         info["probe"] = probe.stderr.strip().split("FATAL:")[-1].strip()
         info["after_probe"] = sql(states)
-    if limit == 600:
+    if limit > 100:
         info.update(memory(out))
     if proxy:
         for name in ["pools", "servers"]:
@@ -198,7 +198,7 @@ def run_load(rate, seconds=60, hold=False, copies=1, proxy=False, limit=100,
     sleep_until(info["epoch_ms"] + seconds*1000 + 500)
     app = call("logs", "--no-color", "app")
     if copies > 1 and not scene.startswith("04"):
-        assert app.count("ready 50") == copies
+        assert app.count("ready 20") == copies
     (out / "app.txt").write_text(app + "\n")
     logs = call("logs", "--no-color", "db").splitlines()
     if scene.startswith("04"):

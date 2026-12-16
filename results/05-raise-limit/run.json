@@ -6,30 +6,30 @@
   "copies": 10,
   "hold": false,
   "proxy": false,
-  "max_connections": 600,
+  "max_connections": 300,
   "reserved": 3,
   "warmup_seconds": 20,
   "open_queue": false,
   "db_cpus": "0-31,48-79",
   "client_cpus": "32-47,80-95",
-  "epoch_ms": 1797416857357,
-  "backends": 500,
-  "rss_kib": 7253488,
-  "pss_kib": 639422,
-  "docker_stats": "797.9MiB / 377.8GiB",
+  "epoch_ms": 1797418751220,
+  "backends": 200,
+  "rss_kib": 2917708,
+  "pss_kib": 266051,
+  "docker_stats": "347.3MiB / 377.8GiB",
   "active": {
-    "mean": 2.466666666666667,
-    "median": 2.5,
+    "mean": 2.533333333333333,
+    "median": 3.0,
     "max": 3
   },
   "idle_in_transaction": {
-    "mean": 0.13333333333333333,
+    "mean": 0.16666666666666666,
     "median": 0.0,
     "max": 1
   },
   "calls": 14999,
-  "total_exec_ms": 72428.54066699921,
-  "mean_ms": 4.828891303886873,
-  "observer_ms": 29997,
-  "query_concurrency": 2.414526141514125
+  "total_exec_ms": 77026.89493400011,
+  "mean_ms": 5.135468693512909,
+  "observer_ms": 29996,
+  "query_concurrency": 2.567905551873587
 }

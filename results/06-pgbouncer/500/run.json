@@ -12,21 +12,21 @@
   "open_queue": false,
   "db_cpus": "0-31,48-79",
   "client_cpus": "32-47,80-95",
-  "epoch_ms": 1797416918241,
-  "servers": 13,
+  "epoch_ms": 1797418812786,
+  "servers": 12,
   "active": {
-    "mean": 2.183333333333333,
+    "mean": 2.3333333333333335,
     "median": 2.0,
     "max": 3
   },
   "idle_in_transaction": {
-    "mean": 0.2,
+    "mean": 0.26666666666666666,
     "median": 0.0,
     "max": 1
   },
-  "calls": 29999,
-  "total_exec_ms": 131595.81644599934,
-  "mean_ms": 4.386673437314555,
+  "calls": 30001,
+  "total_exec_ms": 134944.55345100013,
+  "mean_ms": 4.498001848305061,
   "observer_ms": 59997,
-  "query_concurrency": 2.193373276097127
+  "query_concurrency": 2.2491883502675156
 }

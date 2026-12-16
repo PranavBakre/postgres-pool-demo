@@ -1,603 +1,293 @@
-app-2  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-4  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-1  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-4  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-1  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-4  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3  | 53300 sorry, too many clients already
-app-3  | 53300 sorry, too many clients already
-app-3  | 53300 sorry, too many clients already
-app-8  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3  | 53300 sorry, too many clients already
-app-8  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3  | 53300 sorry, too many clients already
-app-2  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-6  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-6  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-9  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-9   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-9   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-9   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-9   | 53300 sorry, too many clients already
-app-7   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-7   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-1  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-8  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-10  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
 app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-10  | ready 50
-app-9   | 53300 sorry, too many clients already
+app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-8   | 53300 sorry, too many clients already
+app-3   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
 app-7   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-7   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-7   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-10  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-9   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | ready 14
+app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | sample 0 0 14 50 296.1022970000049
+app-3   | sample 1 0 14 46 273.87848699999086
+app-9   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-9   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
 app-9   | 53300 sorry, too many clients already
-app-4  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-9   | 53300 sorry, too many clients already
+app-9   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-9   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-9   | ready 14
+app-9   | sample 0 0 14 50 289.36191799999506
+app-9   | sample 1 0 14 48 278.7308669999911
+app-9   | sample 2 0 14 48 279.400521999989
+app-9   | sample 3 0 14 49 277.7248200000031
+app-9   | sample 4 0 14 49 272.0845690000169
+app-9   | sample 5 0 14 49 283.78052999999636
+app-9   | sample 6 0 14 49 277.01629900001353
+app-4   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-4   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | 53300 sorry, too many clients already
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-10  | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
 app-1   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-10  | sample 0 0 50 51 279.9426079999903
-app-10  | sample 1 0 50 43 235.50617399999828
-app-10  | sample 2 0 50 44 244.7762250000087
-app-10  | sample 3 0 50 44 242.68665399997917
-app-10  | sample 4 0 50 44 243.840406000003
-app-10  | sample 5 0 50 44 243.41398299999855
-app-10  | sample 6 0 50 43 236.5461569999825
-app-10  | sample 7 0 50 44 242.8904129999937
-app-10  | sample 8 0 50 44 241.8770629999999
-app-10  | sample 9 0 50 45 246.4917019999957
-app-3  | 53300 sorry, too many clients already
 app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-3   | 53300 sorry, too many clients already
-app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-1   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
 app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-4   | 53300 sorry, too many clients already
-app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-8   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-10  | sample 10 0 50 45 246.85444500001904
-app-8   | ready 43
-app-10  | sample 11 0 50 45 248.6325429999706
-app-8   | sample 0 0 43 51 278.9140179999995
-app-8   | sample 1 0 43 43 234.46218300001783
-app-6   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-8   | sample 2 0 43 44 244.36844700000074
-app-8   | sample 3 0 43 44 241.31706599999234
-app-8   | sample 4 0 43 43 239.36797099998876
-app-8   | sample 5 0 43 44 243.88860799999748
-app-8   | sample 6 0 43 44 240.2303190000057
-app-8   | sample 7 0 43 44 241.92600400000083
-app-8   | sample 8 0 43 44 242.1250269999946
-app-8   | sample 9 0 43 45 246.661483999982
-app-8   | sample 10 0 43 45 250.51725200000146
 app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
 app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-8   | sample 11 0 43 44 238.67464500002097
-app-5   | 53300 sorry, too many clients already
-app-8   | sample 12 0 43 45 245.39571500000602
-app-1   | 53300 sorry, too many clients already
-app-8   | sample 13 0 43 44 244.01006599998072
-app-1   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-10  | sample 12 0 50 44 242.7577320000055
-app-1   | 53300 sorry, too many clients already
-app-7   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-9   | 53300 sorry, too many clients already
+app-8   | ready 11
+app-10  | 53300 sorry, too many clients already
+app-8   | sample 0 0 11 48 276.7898840000016
+app-8   | sample 1 0 11 46 272.77098700000715
+app-8   | sample 2 0 11 47 273.0516370000187
+app-8   | sample 3 0 11 46 259.5285800000129
+app-8   | sample 4 0 11 47 265.055148000014
+app-8   | sample 5 0 11 48 280.7063639999942
+app-8   | sample 6 0 11 46 266.6564600000165
+app-2   | 53300 sorry, too many clients already
 app-7   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-8   | sample 14 0 43 44 240.40135600000212
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-8   | sample 15 0 43 44 238.88314100001298
 app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
-app-8   | sample 16 0 43 44 239.1788539999834
-app-2   | 53300 sorry, too many clients already
-app-10  | sample 13 0 50 44 241.90721300001314
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-10  | sample 14 0 50 45 252.00313999998616
-app-9   | 53300 sorry, too many clients already
-app-10  | sample 15 0 50 43 237.23458499999106
-app-10  | sample 16 0 50 45 247.5879030000142
-app-5   | 53300 sorry, too many clients already
-app-10  | sample 17 0 50 44 241.52022599999327
+app-9   | sample 7 0 14 47 265.91799500000707
+app-8   | sample 7 0 11 47 274.1589689999819
+app-9   | sample 8 0 14 50 286.39356000001135
+app-9   | sample 9 0 14 49 273.89301499999783
+app-9   | sample 10 0 14 48 287.61317900001814
+app-9   | sample 11 0 14 49 278.48481199999515
+app-9   | sample 12 0 14 49 276.23727500001405
+app-9   | sample 13 0 14 48 270.81775600005494
+app-9   | sample 14 0 14 49 278.7900500000178
+app-9   | sample 15 0 14 49 276.5854430000327
+app-9   | sample 16 0 14 48 272.554770999981
+app-9   | sample 17 0 14 49 274.75309600000764
+app-9   | sample 18 0 14 49 278.45023600005516
+app-9   | sample 19 0 14 48 268.38396200003626
+app-9   | sample 20 0 14 49 274.9474360000095
+app-9   | sample 21 0 14 49 280.7252809999991
+app-9   | sample 22 0 14 48 279.7873969999855
+app-1   | ready 18
+app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-10  | 53300 sorry, too many clients already
 app-6   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
+app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | ready 10
+app-6   | sample 0 0 10 48 281.7229710000029
+app-6   | sample 1 0 10 46 269.6654849999977
+app-6   | sample 2 0 10 46 269.344305000006
+app-6   | sample 3 0 10 47 275.15996000000086
+app-6   | sample 4 0 10 47 279.3840319999981
+app-6   | sample 5 0 10 48 269.333880999995
+app-6   | sample 6 0 10 46 271.9101309999969
+app-6   | sample 7 0 10 47 277.82295400001385
+app-6   | sample 8 0 10 46 266.71398899999986
+app-6   | sample 9 0 10 47 269.3550110000033
+app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | sample 10 0 10 47 309.04837499998393
+app-10  | 53300 sorry, too many clients already
+app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | sample 11 0 10 47 274.32514299998
+app-2   | 53300 sorry, too many clients already
+app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-6   | sample 12 0 10 47 305.8949119999743
+app-10  | 53300 sorry, too many clients already
+app-6   | sample 13 0 10 46 264.41961599999195
+app-6   | sample 14 0 10 47 268.4148600000335
+app-3   | sample 2 0 14 48 272.9964289999807
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | sample 3 0 14 48 273.01375200000257
+app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-2   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-2   | ready 9
+app-2   | sample 0 0 9 50 295.6531919999943
+app-2   | sample 1 0 9 46 275.165653
+app-2   | sample 2 0 9 48 275.2459759999947
+app-2   | sample 3 0 9 48 273.3873340000064
+app-2   | sample 4 0 9 48 275.5210610000031
+app-2   | sample 5 0 9 48 270.92493000001923
+app-2   | sample 6 0 9 48 283.3873760000097
+app-2   | sample 7 0 9 47 270.84137199999896
+app-2   | sample 8 0 9 48 277.59602600001017
+app-2   | sample 9 0 9 47 266.253053000044
+app-8   | sample 8 0 11 46 264.5866350000106
+app-1   | sample 0 0 18 51 316.11106599999766
+app-1   | sample 1 0 18 47 275.2625829999997
+app-1   | sample 2 0 18 49 279.2050140000101
+app-1   | sample 3 0 18 49 287.2630800000006
+app-1   | sample 4 0 18 49 284.8046449999965
+app-1   | sample 5 0 18 49 302.9471929999927
+app-1   | sample 6 0 18 48 292.3480119999949
+app-1   | sample 7 0 18 49 278.5887559999974
+app-1   | sample 8 0 18 49 289.9760780000033
+app-1   | sample 9 0 18 48 272.0799240000124
+app-1   | sample 10 0 18 48 287.9155390000378
+app-1   | sample 11 0 18 49 280.545546999987
+app-1   | sample 12 0 18 49 289.0898099999831
+app-1   | sample 13 0 18 49 276.9845949999799
+app-9   | sample 23 0 14 48 282.8323550000132
+app-1   | sample 14 0 18 48 277.9018520000027
+app-1   | sample 15 0 18 49 276.6806039999792
+app-9   | sample 24 0 14 49 287.5487080000239
+app-6   | sample 15 0 10 47 261.27062600001955
 app-7   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-6   | sample 16 0 10 47 268.63766300002317
+app-1   | sample 16 0 18 49 285.5567109999902
+app-2   | sample 10 0 9 48 292.63460099999793
+app-2   | sample 11 0 9 47 269.2916529999784
+app-2   | sample 12 0 9 48 279.6227259999723
+app-2   | sample 13 0 9 48 277.12216599998646
+app-2   | sample 14 0 9 48 276.5590860000084
+app-2   | sample 15 0 9 47 260.9142690000008
+app-2   | sample 16 0 9 48 274.3226380000269
+app-2   | sample 17 0 9 48 270.75213699996675
+app-2   | sample 18 0 9 47 266.71235499998875
+app-2   | sample 19 0 9 48 271.5397549999616
+app-2   | sample 20 0 9 48 276.10032399997
+app-2   | sample 21 0 9 47 266.76810700001806
+app-2   | sample 22 0 9 49 276.3749709999902
+app-2   | sample 23 0 9 47 269.8962070000198
+app-2   | sample 24 0 9 48 274.88743299999624
+app-2   | sample 25 0 9 48 275.9950929999977
+app-2   | sample 26 0 9 48 277.9958530000149
+app-4   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-2   | sample 27 0 9 47 272.3404770000052
+app-10  | 53300 sorry, too many clients already
+app-3   | sample 4 0 14 48 273.3959950000062
+app-10  | 53300 sorry, too many clients already
+app-10  | 53300 sorry, too many clients already
+app-10  | ready 0
+app-10  | sample 0 0 0 0 0
+app-6   | sample 17 0 10 46 268.2234750000207
 app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-8   | sample 17 0 43 45 245.61034000001382
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-10  | sample 18 0 50 44 241.84727299999213
-app-7   | 53300 sorry, too many clients already
-app-10  | sample 19 0 50 44 241.81365699999878
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-8   | sample 18 0 43 44 239.23364399998536
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-8   | sample 19 0 43 44 241.94989699997677
-app-4   | 53300 sorry, too many clients already
-app-10  | sample 20 0 50 45 246.80706099997042
-app-10  | sample 21 0 50 44 240.88783200002217
-app-10  | sample 22 0 50 44 247.22506400001294
-app-8   | sample 20 0 43 45 246.73727699997835
-app-10  | sample 23 0 50 45 246.53898999998637
-app-8   | sample 21 0 43 44 239.8888169999991
-app-2   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-10  | sample 24 0 50 44 241.43557700000383
-app-10  | sample 25 0 50 44 240.730616000008
-app-10  | sample 26 0 50 44 241.83508100002655
-app-10  | sample 27 0 50 45 245.65332299999864
-app-10  | sample 28 0 50 44 239.65118299997994
-app-10  | sample 29 0 50 45 245.7759750000332
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | 53300 sorry, too many clients already
-app-4   | ready 0
-app-2   | 53300 sorry, too many clients already
-app-4   | sample 0 0 0 0 0
-app-4   | sample 1 0 0 0 0
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | 53300 sorry, too many clients already
-app-3   | ready 0
-app-3   | sample 0 0 0 0 0
-app-5   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-3   | sample 1 0 0 0 0
-app-4   | sample 2 0 0 0 0
-app-3   | sample 2 0 0 0 0
-app-3   | sample 3 0 0 0 0
-app-3   | sample 4 0 0 0 0
-app-3   | sample 5 0 0 0 0
-app-3   | sample 6 0 0 0 0
-app-3   | sample 7 0 0 0 0
-app-3   | sample 8 0 0 0 0
-app-8   | sample 22 0 43 44 242.65973400003713
-app-9   | 53300 sorry, too many clients already
-app-8   | sample 23 0 43 44 240.80230400000437
-app-8   | sample 24 0 43 45 245.20573600003263
-app-8   | sample 25 0 43 44 239.874831000001
-app-8   | sample 26 0 43 44 240.7045050000088
-app-8   | sample 27 0 43 44 240.38425799998367
-app-8   | sample 28 0 43 45 244.8809719999772
-app-8   | sample 29 0 43 44 240.3385119999948
-app-3   | sample 9 0 0 0 0
-app-3   | sample 10 0 0 0 0
-app-3   | sample 11 0 0 0 0
-app-4   | sample 3 0 0 0 0
-app-7   | 53300 sorry, too many clients already
-app-4   | sample 4 0 0 0 0
-app-6   | 53300 sorry, too many clients already
-app-4   | sample 5 0 0 0 0
-app-6   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-4   | sample 6 0 0 0 0
-app-2   | 53300 sorry, too many clients already
-app-5   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-5   | ready 0
-app-5   | sample 0 0 0 0 0
-app-5   | sample 1 0 0 0 0
-app-5   | sample 2 0 0 0 0
-app-5   | sample 3 0 0 0 0
-app-5   | sample 4 0 0 0 0
-app-5   | sample 5 0 0 0 0
-app-5   | sample 6 0 0 0 0
-app-5   | sample 7 0 0 0 0
-app-5   | sample 8 0 0 0 0
-app-5   | sample 9 0 0 0 0
-app-5   | sample 10 0 0 0 0
-app-5   | sample 11 0 0 0 0
-app-5   | sample 12 0 0 0 0
-app-5   | sample 13 0 0 0 0
-app-5   | sample 14 0 0 0 0
-app-9   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-1   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | 53300 sorry, too many clients already
-app-9   | ready 0
-app-9   | sample 0 0 0 0 0
-app-9   | sample 1 0 0 0 0
-app-9   | sample 2 0 0 0 0
-app-5   | sample 15 0 0 0 0
-app-5   | sample 16 0 0 0 0
-app-5   | sample 17 0 0 0 0
-app-5   | sample 18 0 0 0 0
-app-5   | sample 19 0 0 0 0
-app-4   | sample 7 0 0 0 0
-app-3   | sample 12 0 0 0 0
-app-4   | sample 8 0 0 0 0
-app-4   | sample 9 0 0 0 0
-app-3   | sample 13 0 0 0 0
-app-3   | sample 14 0 0 0 0
-app-3   | sample 15 0 0 0 0
-app-3   | sample 16 0 0 0 0
-app-3   | sample 17 0 0 0 0
-app-9   | sample 3 0 0 0 0
-app-9   | sample 4 0 0 0 0
-app-9   | sample 5 0 0 0 0
-app-3   | sample 18 0 0 0 0
-app-3   | sample 19 0 0 0 0
-app-3   | sample 20 0 0 0 0
-app-3   | sample 21 0 0 0 0
-app-1   | 53300 sorry, too many clients already
-app-1   | ready 3
-app-1   | sample 0 0 3 48 259.40091400001256
-app-1   | sample 1 0 3 42 228.8468500000199
-app-1   | sample 2 0 3 42 229.3912640000126
-app-1   | sample 3 0 3 42 230.98694199997772
-app-1   | sample 4 0 3 42 229.09533599998758
-app-1   | sample 5 0 3 42 232.0734759999832
-app-1   | sample 6 0 3 42 228.42464700001437
-app-1   | sample 7 0 3 43 239.10510400002022
-app-1   | sample 8 0 3 42 229.2836869999992
-app-1   | sample 9 0 3 43 234.88656300000366
-app-4   | sample 10 0 0 0 0
-app-1   | sample 10 0 3 43 238.37082699999155
-app-1   | sample 11 0 3 43 238.64278600001853
-app-1   | sample 12 0 3 42 231.2488259999809
-app-3   | sample 22 0 0 0 0
-app-3   | sample 23 0 0 0 0
-app-3   | sample 24 0 0 0 0
-app-3   | sample 25 0 0 0 0
-app-3   | sample 26 0 0 0 0
-app-3   | sample 27 0 0 0 0
-app-2   | 53300 sorry, too many clients already
-app-9   | sample 6 0 0 0 0
-app-2   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-4   | sample 11 0 0 0 0
-app-6   | 53300 sorry, too many clients already
-app-4   | sample 12 0 0 0 0
-app-4   | sample 13 0 0 0 0
-app-4   | sample 14 0 0 0 0
-app-4   | sample 15 0 0 0 0
-app-4   | sample 16 0 0 0 0
-app-3   | sample 28 0 0 0 0
-app-3   | sample 29 0 0 0 0
-app-1   | sample 13 0 3 43 238.12870399998064
-app-1   | sample 14 0 3 42 231.5960789999881
-app-1   | sample 15 0 3 43 237.8592550000103
-app-1   | sample 16 0 3 42 231.99118900000758
-app-1   | sample 17 0 3 42 230.18689599997742
-app-1   | sample 18 0 3 42 229.23665600000095
-app-6   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-2   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-5   | sample 20 0 0 0 0
-app-7   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-2   | ready 0
-app-2   | sample 0 0 0 0 0
-app-2   | sample 1 0 0 0 0
-app-2   | sample 2 0 0 0 0
-app-2   | sample 3 0 0 0 0
-app-5   | sample 21 0 0 0 0
-app-2   | sample 4 0 0 0 0
-app-2   | sample 5 0 0 0 0
-app-2   | sample 6 0 0 0 0
-app-2   | sample 7 0 0 0 0
-app-2   | sample 8 0 0 0 0
-app-5   | sample 22 0 0 0 0
-app-2   | sample 9 0 0 0 0
-app-4   | sample 17 0 0 0 0
-app-4   | sample 18 0 0 0 0
-app-4   | sample 19 0 0 0 0
-app-4   | sample 20 0 0 0 0
-app-4   | sample 21 0 0 0 0
-app-4   | sample 22 0 0 0 0
-app-4   | sample 23 0 0 0 0
-app-4   | sample 24 0 0 0 0
-app-4   | sample 25 0 0 0 0
-app-4   | sample 26 0 0 0 0
-app-4   | sample 27 0 0 0 0
-app-5   | sample 23 0 0 0 0
-app-5   | sample 24 0 0 0 0
-app-4   | sample 28 0 0 0 0
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-9   | sample 7 0 0 0 0
-app-6   | 53300 sorry, too many clients already
-app-6   | 53300 sorry, too many clients already
-app-9   | sample 8 0 0 0 0
-app-6   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-7   | 53300 sorry, too many clients already
-app-2   | sample 10 0 0 0 0
-app-2   | sample 11 0 0 0 0
-app-5   | sample 25 0 0 0 0
-app-5   | sample 26 0 0 0 0
-app-5   | sample 27 0 0 0 0
-app-5   | sample 28 0 0 0 0
-app-5   | sample 29 0 0 0 0
+app-6   | sample 18 0 10 47 268.4474310000078
 app-7   | 53300 sorry, too many clients already
 app-7   | 53300 sorry, too many clients already
 app-7   | 53300 sorry, too many clients already
 app-7   | 53300 sorry, too many clients already
 app-7   | 53300 sorry, too many clients already
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-5   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-5   | ready 9
+app-5   | sample 0 0 9 51 318.10083099998883
+app-5   | sample 1 0 9 47 274.14507899999444
+app-5   | sample 2 0 9 49 291.90360399999554
+app-5   | sample 3 0 9 49 283.9647470000018
+app-10  | sample 1 0 0 0 0
+app-7   | 53300 sorry, too many clients already
+app-7   | 53300 sorry, too many clients already
+app-1   | sample 17 0 18 49 273.3692999999839
+app-7   | 53300 sorry, too many clients already
+app-7   | 53300 sorry, too many clients already
+app-1   | sample 18 0 18 48 279.88002799997776
+app-1   | sample 19 0 18 49 287.1838309999803
+app-1   | sample 20 0 18 49 294.5933929999883
+app-1   | sample 21 0 18 48 295.2870909999765
+app-1   | sample 22 0 18 48 291.97589100000187
+app-3   | sample 5 0 14 48 278.05442699998457
+app-3   | sample 6 0 14 48 282.45258399999875
+app-3   | sample 7 0 14 47 267.1240619999953
+app-3   | sample 8 0 14 48 272.8787830000074
+app-3   | sample 9 0 14 47 271.8222659999774
+app-3   | sample 10 0 14 48 283.11887299999216
+app-3   | sample 11 0 14 47 262.97969799999555
+app-3   | sample 12 0 14 48 278.3683589999491
+app-8   | sample 9 0 11 47 269.7882500000087
+app-1   | sample 23 0 18 49 283.0066910000096
+app-8   | sample 10 0 11 47 280.35458199999266
+app-10  | sample 2 0 0 0 0
+app-2   | sample 28 0 9 48 276.26207300000533
+app-2   | sample 29 0 9 48 276.87536799998634
+app-1   | sample 24 0 18 49 284.69475700001203
+app-7   | 53300 sorry, too many clients already
+app-3   | sample 13 0 14 48 273.49331500004337
+app-3   | sample 14 0 14 48 264.5401980000097
+app-3   | sample 15 0 14 47 266.8704389999766
+app-3   | sample 16 0 14 48 268.85659099998156
+app-3   | sample 17 0 14 48 263.0843450000175
+app-3   | sample 18 0 14 48 268.8597729999892
+app-3   | sample 19 0 14 47 263.73682000000554
+app-3   | sample 20 0 14 48 273.27506999999605
+app-3   | sample 21 0 14 47 262.4705729999987
+app-3   | sample 22 0 14 49 275.7020299999931
+app-3   | sample 23 0 14 47 267.185235000019
+app-3   | sample 24 0 14 48 268.32504199999676
+app-10  | sample 3 0 0 0 0
+app-4   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-10  | sample 4 0 0 0 0
+app-8   | sample 11 0 11 47 262.4240520000094
+app-10  | sample 5 0 0 0 0
+app-8   | sample 12 0 11 47 271.3819730000105
+app-6   | sample 19 0 10 46 276.12392100001307
+app-1   | sample 25 0 18 49 281.60392200000933
+app-6   | sample 20 0 10 47 286.5834489999761
+app-6   | sample 21 0 10 48 289.15852599997015
+app-6   | sample 22 0 10 46 278.894535000014
+app-6   | sample 23 0 10 47 276.98269299999083
+app-6   | sample 24 0 10 47 267.3298109999887
+app-6   | sample 25 0 10 45 259.3027159999838
+app-6   | sample 26 0 10 48 280.80507700002636
+app-6   | sample 27 0 10 47 270.8256060000058
+app-6   | sample 28 0 10 47 274.05306099999143
+app-6   | sample 29 0 10 47 271.2102790000281
+app-7   | 53300 sorry, too many clients already
+app-8   | sample 13 0 11 47 260.3168270000024
+app-7   | 53300 sorry, too many clients already
+app-7   | 53300 sorry, too many clients already
+app-4   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-7   | 53300 sorry, too many clients already
+app-3   | sample 25 0 14 48 263.17267700001685
+app-9   | sample 25 0 14 49 282.83211000001756
+app-4   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-4   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-4   | 53300 remaining connection slots are reserved for roles with the SUPERUSER attribute
+app-3   | sample 26 0 14 47 268.62820599999395
+app-3   | sample 27 0 14 48 277.66214500003116
+app-3   | sample 28 0 14 48 276.92409799997404
+app-3   | sample 29 0 14 47 268.86764000000403
+app-5   | sample 4 0 9 49 292.7240869999987
+app-5   | sample 5 0 9 48 280.1371390000095
+app-5   | sample 6 0 9 49 292.0683399999907
+app-5   | sample 7 0 9 49 293.66411899999366
+app-9   | sample 26 0 14 49 291.0824749999956
+app-1   | sample 26 0 18 48 276.97386199996254
+app-1   | sample 27 0 18 49 285.4269839999906
+app-10  | sample 6 0 0 0 0
+app-1   | sample 28 0 18 49 284.05509100001655
+app-9   | sample 27 0 14 48 278.3423219999968
+app-9   | sample 28 0 14 49 286.29899599996133
+app-9   | sample 29 0 14 48 277.9666630000211
+app-1   | sample 29 0 18 49 282.33657199997833
 app-7   | ready 0
 app-7   | sample 0 0 0 0 0
 app-7   | sample 1 0 0 0 0
@@ -608,7 +298,56 @@ app-7   | sample 5 0 0 0 0
 app-7   | sample 6 0 0 0 0
 app-7   | sample 7 0 0 0 0
 app-7   | sample 8 0 0 0 0
-app-4   | sample 29 0 0 0 0
+app-8   | sample 14 0 11 46 255.57125299998734
+app-8   | sample 15 0 11 47 262.85590399999637
+app-8   | sample 16 0 11 47 265.83330699998623
+app-8   | sample 17 0 11 46 255.5561300000045
+app-8   | sample 18 0 11 47 264.1230810000052
+app-8   | sample 19 0 11 47 266.00499899998977
+app-8   | sample 20 0 11 46 262.63326800000505
+app-8   | sample 21 0 11 48 269.6437500000102
+app-8   | sample 22 0 11 46 259.20898899999156
+app-8   | sample 23 0 11 47 267.59393000000273
+app-8   | sample 24 0 11 47 267.08106899999984
+app-8   | sample 25 0 11 47 267.9839989999746
+app-8   | sample 26 0 11 46 268.97433899999305
+app-8   | sample 27 0 11 47 273.3776699999871
+app-8   | sample 28 0 11 46 264.9616230000174
+app-8   | sample 29 0 11 47 272.2831420000075
+app-4   | ready 12
+app-4   | sample 0 0 12 50 297.48062800000844
+app-4   | sample 1 0 12 48 288.71131799999057
+app-4   | sample 2 0 12 48 274.0682009999837
+app-4   | sample 3 0 12 49 288.31365399999777
+app-4   | sample 4 0 12 49 283.243193000013
+app-4   | sample 5 0 12 49 293.00740399999995
+app-4   | sample 6 0 12 48 276.1592889999847
+app-4   | sample 7 0 12 50 288.03822100000616
+app-4   | sample 8 0 12 48 274.3623560000051
+app-4   | sample 9 0 12 49 276.54510500001925
+app-4   | sample 10 0 12 48 318.5083480000103
+app-4   | sample 11 0 12 49 298.76774199996726
+app-4   | sample 12 0 12 48 305.52330999999685
+app-4   | sample 13 0 12 49 277.2105139999985
+app-4   | sample 14 0 12 49 283.6772989999954
+app-4   | sample 15 0 12 49 276.1838650000209
+app-4   | sample 16 0 12 48 274.5028289999682
+app-4   | sample 17 0 12 49 274.83178900001803
+app-4   | sample 18 0 12 49 282.1035469999915
+app-4   | sample 19 0 12 48 279.1132309999666
+app-4   | sample 20 0 12 49 281.14094399999885
+app-10  | sample 7 0 0 0 0
+app-10  | sample 8 0 0 0 0
+app-10  | sample 9 0 0 0 0
+app-10  | sample 10 0 0 0 0
+app-10  | sample 11 0 0 0 0
+app-10  | sample 12 0 0 0 0
+app-10  | sample 13 0 0 0 0
+app-10  | sample 14 0 0 0 0
+app-10  | sample 15 0 0 0 0
+app-10  | sample 16 0 0 0 0
+app-10  | sample 17 0 0 0 0
+app-10  | sample 18 0 0 0 0
 app-7   | sample 9 0 0 0 0
 app-7   | sample 10 0 0 0 0
 app-7   | sample 11 0 0 0 0
@@ -620,95 +359,55 @@ app-7   | sample 16 0 0 0 0
 app-7   | sample 17 0 0 0 0
 app-7   | sample 18 0 0 0 0
 app-7   | sample 19 0 0 0 0
-app-1   | sample 19 0 3 44 240.51990600000136
-app-9   | sample 9 0 0 0 0
-app-6   | 53300 sorry, too many clients already
-app-9   | sample 10 0 0 0 0
-app-2   | sample 12 0 0 0 0
-app-9   | sample 11 0 0 0 0
-app-2   | sample 13 0 0 0 0
-app-9   | sample 12 0 0 0 0
-app-1   | sample 20 0 3 42 229.03575799999817
-app-9   | sample 13 0 0 0 0
-app-9   | sample 14 0 0 0 0
-app-1   | sample 21 0 3 43 234.71817499998724
-app-9   | sample 15 0 0 0 0
-app-6   | ready 0
-app-9   | sample 16 0 0 0 0
-app-9   | sample 17 0 0 0 0
 app-7   | sample 20 0 0 0 0
-app-9   | sample 18 0 0 0 0
 app-7   | sample 21 0 0 0 0
-app-6   | sample 0 0 0 0 0
 app-7   | sample 22 0 0 0 0
 app-7   | sample 23 0 0 0 0
-app-6   | sample 1 0 0 0 0
-app-6   | sample 2 0 0 0 0
-app-6   | sample 3 0 0 0 0
-app-6   | sample 4 0 0 0 0
-app-6   | sample 5 0 0 0 0
-app-2   | sample 14 0 0 0 0
-app-6   | sample 6 0 0 0 0
-app-6   | sample 7 0 0 0 0
-app-1   | sample 22 0 3 42 229.23451800002658
-app-1   | sample 23 0 3 43 233.32845700000325
-app-1   | sample 24 0 3 42 227.17749200000253
-app-1   | sample 25 0 3 43 238.06970500001626
-app-1   | sample 26 0 3 42 231.69761399997515
-app-1   | sample 27 0 3 43 236.9084670000011
 app-7   | sample 24 0 0 0 0
-app-1   | sample 28 0 3 42 230.1424290000068
 app-7   | sample 25 0 0 0 0
-app-1   | sample 29 0 3 43 235.29231499997695
 app-7   | sample 26 0 0 0 0
+app-5   | sample 8 0 9 49 280.50978800000667
 app-7   | sample 27 0 0 0 0
 app-7   | sample 28 0 0 0 0
 app-7   | sample 29 0 0 0 0
-app-2   | sample 15 0 0 0 0
-app-9   | sample 19 0 0 0 0
-app-9   | sample 20 0 0 0 0
-app-9   | sample 21 0 0 0 0
-app-9   | sample 22 0 0 0 0
-app-9   | sample 23 0 0 0 0
-app-6   | sample 8 0 0 0 0
-app-6   | sample 9 0 0 0 0
-app-6   | sample 10 0 0 0 0
-app-6   | sample 11 0 0 0 0
-app-6   | sample 12 0 0 0 0
-app-6   | sample 13 0 0 0 0
-app-6   | sample 14 0 0 0 0
-app-6   | sample 15 0 0 0 0
-app-6   | sample 16 0 0 0 0
-app-6   | sample 17 0 0 0 0
-app-6   | sample 18 0 0 0 0
-app-6   | sample 19 0 0 0 0
-app-6   | sample 20 0 0 0 0
-app-2   | sample 16 0 0 0 0
-app-2   | sample 17 0 0 0 0
-app-2   | sample 18 0 0 0 0
-app-2   | sample 19 0 0 0 0
-app-2   | sample 20 0 0 0 0
-app-2   | sample 21 0 0 0 0
-app-6   | sample 21 0 0 0 0
-app-2   | sample 22 0 0 0 0
-app-2   | sample 23 0 0 0 0
-app-2   | sample 24 0 0 0 0
-app-6   | sample 22 0 0 0 0
-app-6   | sample 23 0 0 0 0
-app-6   | sample 24 0 0 0 0
-app-6   | sample 25 0 0 0 0
-app-6   | sample 26 0 0 0 0
-app-6   | sample 27 0 0 0 0
-app-6   | sample 28 0 0 0 0
-app-6   | sample 29 0 0 0 0
-app-9   | sample 24 0 0 0 0
-app-9   | sample 25 0 0 0 0
-app-9   | sample 26 0 0 0 0
-app-9   | sample 27 0 0 0 0
-app-9   | sample 28 0 0 0 0
-app-2   | sample 25 0 0 0 0
-app-9   | sample 29 0 0 0 0
-app-2   | sample 26 0 0 0 0
-app-2   | sample 27 0 0 0 0
-app-2   | sample 28 0 0 0 0
-app-2   | sample 29 0 0 0 0
+app-5   | sample 9 0 9 48 287.51175600001807
+app-5   | sample 10 0 9 49 289.77823099997477
+app-5   | sample 11 0 9 48 267.52138599996397
+app-5   | sample 12 0 9 49 278.9061670000083
+app-5   | sample 13 0 9 49 278.04842600001575
+app-5   | sample 14 0 9 49 277.46303200002876
+app-10  | sample 19 0 0 0 0
+app-10  | sample 20 0 0 0 0
+app-10  | sample 21 0 0 0 0
+app-10  | sample 22 0 0 0 0
+app-10  | sample 23 0 0 0 0
+app-10  | sample 24 0 0 0 0
+app-10  | sample 25 0 0 0 0
+app-10  | sample 26 0 0 0 0
+app-10  | sample 27 0 0 0 0
+app-10  | sample 28 0 0 0 0
+app-10  | sample 29 0 0 0 0
+app-4   | sample 21 0 12 48 280.12181000001874
+app-5   | sample 15 0 9 48 286.35265900001104
+app-4   | sample 22 0 12 49 275.5129859999797
+app-4   | sample 23 0 12 49 286.62645200001134
+app-4   | sample 24 0 12 48 275.73202699998365
+app-4   | sample 25 0 12 49 286.096357000024
+app-4   | sample 26 0 12 49 287.12747600001603
+app-4   | sample 27 0 12 48 281.2355820000157
+app-4   | sample 28 0 12 49 280.20878899998206
+app-4   | sample 29 0 12 49 285.7062790000127
+app-5   | sample 16 0 9 49 286.26866900001187
+app-5   | sample 17 0 9 49 271.7397619999974
+app-5   | sample 18 0 9 48 273.5832429999573
+app-5   | sample 19 0 9 49 287.24558100003196
+app-5   | sample 20 0 9 49 285.70836600004986
+app-5   | sample 21 0 9 49 285.6000179999828
+app-5   | sample 22 0 9 48 277.75035800001933
+app-5   | sample 23 0 9 48 283.20828300002904
+app-5   | sample 24 0 9 49 278.2346330000146
+app-5   | sample 25 0 9 49 281.35557900000276
+app-5   | sample 26 0 9 48 277.8868249999796
+app-5   | sample 27 0 9 49 292.7383789999658
+app-5   | sample 28 0 9 49 288.22618100000545
+app-5   | sample 29 0 9 49 286.0675719999781

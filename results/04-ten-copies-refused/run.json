@@ -12,23 +12,23 @@
   "open_queue": false,
   "db_cpus": "0-31,48-79",
   "client_cpus": "32-47,80-95",
-  "epoch_ms": 1797416797148,
-  "before_probe": "active|1\nidle|95",
+  "epoch_ms": 1797418690745,
+  "before_probe": "active|1\nidle|95\nidle in transaction|1",
   "probe": "remaining connection slots are reserved for roles with the SUPERUSER attribute",
-  "after_probe": "active|1\nidle|95",
+  "after_probe": "active|3\nidle|94",
   "active": {
-    "mean": 0.5333333333333333,
-    "median": 0.5,
-    "max": 2
+    "mean": 2,
+    "median": 2.0,
+    "max": 3
   },
   "idle_in_transaction": {
-    "mean": 0.03333333333333333,
+    "mean": 0.13333333333333333,
     "median": 0.0,
-    "max": 1
+    "max": 2
   },
-  "calls": 3945,
-  "total_exec_ms": 19328.248998999952,
-  "mean_ms": 4.899429404055755,
+  "calls": 11516,
+  "total_exec_ms": 58867.83638500011,
+  "mean_ms": 5.111830182789173,
   "observer_ms": 29997,
-  "query_concurrency": 0.6443394005733891
+  "query_concurrency": 1.962457458579195
 }

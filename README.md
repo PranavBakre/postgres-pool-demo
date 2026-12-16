@@ -12,10 +12,10 @@ Latency is in milliseconds. The last column counts HTTP 200 responses completed 
 | [02 · 500/s](results/02-8pm/constant/chart.html) | The pool queue reached 24,233 | 24,500 | 48,017 | 5,747 / 30,000 |
 | [02 · ramp](results/02-8pm/ramp/chart.html) | p99 passed 1, 2 and 4 s at seconds 5, 8 and 14 | 11,986 | 30,184 | 5,779 / 17,925 |
 | [03 · 500/s](results/03-fix/chart.html) | Release before payment, 0 sampled waiters at peak | 205.39 | 206.78 | 29,897 / 30,000 |
-| [04 · 500/s](results/04-ten-copies-refused/summary.json) | Ten eager pools, 11,056 HTTP 503s | 206.23 | 207.48 | 3,917 / 15,000 |
-| [05 · 500/s](results/05-raise-limit/summary.json) | Limit 600, all 500 clients connected | 206.09 | 207.60 | 14,897 / 15,000 |
-| [06 · 500/s](results/06-pgbouncer/500/chart.html) | 13 PgBouncer server connections at the snapshot | 205.82 | 207.17 | 29,897 / 30,000 |
-| [06 · 5,000/s](results/06-pgbouncer/5000/chart.html) | 50 server connections, zero drops or errors | 206.78 | 220.96 | 298,963 / 299,999 |
+| [04 · 500/s](results/04-ten-copies-refused/summary.json) | Ten pools of 20 want 200 connections, 3,481 HTTP 503s | 206.57 | 209.00 | 11,440 / 15,000 |
+| [05 · 500/s](results/05-raise-limit/summary.json) | Limit 300, all 200 clients connected | 206.61 | 208.99 | 14,897 / 15,000 |
+| [06 · 500/s](results/06-pgbouncer/500/chart.html) | 200 app connections share 12 PgBouncer server connections | 206.13 | 208.31 | 29,897 / 30,000 |
+| [06 · 5,000/s](results/06-pgbouncer/5000/chart.html) | No errors, but all 50 server connections fill and requests queue | 594.40 | 756.18 | 298,917 / 299,998 |
 
 [07 · Session timeout](results/07-timeout-leak/summary.json) sets a two-second timeout when the pool opens a client. A second client takes that backend. Its report fails after 2.001 s. The original client gets another backend and runs for 60.001 s. SET LOCAL in each transaction and ALTER ROLE with recycled server sessions both cancel both reports in about two seconds. This test uses pg_sleep.
 
@@ -33,18 +33,18 @@ Hold and query times are means in ms. Active and idle in transaction show mean, 
 | 02 constant | 207.32 | 5.92 | 0.52 / 0 / 4 | 19.17 / 20 / 20 | 0.57 |
 | 02 ramp | 206.33 | 5.12 | 0.57 / 0 / 3 | 19.17 / 20 / 20 | 0.49 |
 | 03 | 4.91 | 4.43 | 2.25 / 2 / 3 | 0.13 / 0 / 1 | 2.21 |
-| 04 | 5.49 | 4.90 | 0.53 / 0.5 / 2 | 0.03 / 0 / 1 | 0.64 |
-| 05 | 5.41 | 4.83 | 2.47 / 2.5 / 3 | 0.13 / 0 / 1 | 2.41 |
-| 06 at 500/s | 5.12 | 4.39 | 2.18 / 2 / 3 | 0.20 / 0 / 1 | 2.19 |
-| 06 at 5,000/s | 7.16 | 5.86 | 29.45 / 30 / 44 | 2.83 / 2 / 9 | 29.32 |
+| 04 | 5.79 | 5.11 | 2.00 / 2 / 3 | 0.13 / 0 / 2 | 1.96 |
+| 05 | 5.82 | 5.14 | 2.53 / 3 / 3 | 0.17 / 0 / 1 | 2.57 |
+| 06 at 500/s | 5.36 | 4.50 | 2.33 / 2 / 3 | 0.27 / 0 / 1 | 2.25 |
+| 06 at 5,000/s | 27.09 | 7.76 | 39.43 / 43 / 50 | 4.17 / 4 / 12 | 39.13 |
 
 **Twenty connections.** In 02 the slow log was empty while the last second's p99 reached 48.50 s. Only 5,747 responses finished. The remaining 24,253 have unknown final latencies. In 03, dividing 20 by the measured hold time gives 4,071 requests/s at that cost. A pool's hold time changes with load.
 
-**Ten copies.** Each replica checks out 50 clients at startup. Setting min to 50 retains them. In 04 the startup race left 96 app sessions. The observer occupied one more slot. The next connection failed with `remaining connection slots are reserved for roles with the SUPERUSER attribute`. A partially opened pool returns 503 when all its clients are busy. Traffic splits unevenly across replicas.
+**Ten copies.** Each replica checks out 20 clients at startup and keeps them. Together they want 200, and Postgres has 97 slots for ordinary roles. In 04 the app holds all 97, almost all of them idle. The next connection fails with `remaining connection slots are reserved for roles with the SUPERUSER attribute`. A partially opened pool returns 503 when all its clients are busy. Traffic splits unevenly across replicas.
 
-**Memory.** With the higher limit, summed RSS was 7,253,488 KiB. Summed PSS was 639,422 KiB. Use PSS for the backends' share because it divides shared pages across processes. Docker reported 797.9 MiB for the whole database container. [Per-backend PID, RSS and PSS](results/05-raise-limit/smaps.txt)
+**Memory.** With the higher limit, summed RSS for 200 backends was 2,917,708 KiB. Summed PSS was 266,051 KiB. Use PSS for the backends' share because it divides shared pages across processes. Docker reported 347.3 MiB for the whole database container. [Per-backend PID, RSS and PSS](results/05-raise-limit/smaps.txt)
 
-**Transaction pooling.** At 5,000/s and 5 ms per scan the workload needs about 25 simultaneous scans. PgBouncer 1.26.1 allows 50 server connections for transaction overhead and bursts. One process reached 78.53% of one core at most across five samples. The 500/s and 5,000/s runs completed 498.28 and 4,982.72 successes/s within their windows. All measured starts eventually succeeded.
+**Transaction pooling.** At 500/s, PgBouncer 1.26.1 served ten copies over 12 server connections, with latency level with scene 03. At 5,000/s the queue moved. A transaction took longer under load, all 50 server connections were in use at peak, and up to 2,527 requests waited in the app pools. Every request still succeeded. An earlier run with 50 clients per copy held p99 at 221 ms at the same rate, so treat 5,000/s as the edge of this setup. One PgBouncer process reached 89.45% of one core across five samples.
 
 ## Run it
 

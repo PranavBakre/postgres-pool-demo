@@ -1,405 +1,104 @@
-db-1  | 2026-12-16 10:26:14.765 UTC [139] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.765 UTC [138] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.766 UTC [143] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.766 UTC [140] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.766 UTC [142] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.766 UTC [141] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.766 UTC [145] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.876 UTC [195] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.876 UTC [196] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.876 UTC [197] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [198] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [199] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [200] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [201] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [202] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [203] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [204] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [205] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [206] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [208] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [207] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.877 UTC [209] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [211] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [210] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [213] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [214] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [215] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [216] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [212] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [219] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [220] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [221] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [222] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [224] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [225] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [226] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [223] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [218] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.878 UTC [227] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.879 UTC [228] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.879 UTC [229] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.879 UTC [231] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.879 UTC [232] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.880 UTC [230] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.880 UTC [217] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.887 UTC [233] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.887 UTC [234] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.887 UTC [235] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.887 UTC [236] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.887 UTC [237] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:14.904 UTC [189] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.904 UTC [188] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.904 UTC [190] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:14.904 UTC [191] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.060 UTC [242] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.060 UTC [243] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.060 UTC [244] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.060 UTC [245] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.060 UTC [246] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.060 UTC [247] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [248] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [249] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [250] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [251] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [252] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [253] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [254] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [255] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [256] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [257] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [258] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [259] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [260] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.061 UTC [261] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [262] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [263] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [264] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [265] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [266] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [267] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [268] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [270] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [271] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [273] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [274] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [275] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [269] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [276] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [277] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [278] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.062 UTC [279] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.063 UTC [283] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.063 UTC [285] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.063 UTC [286] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.063 UTC [287] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.063 UTC [284] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.064 UTC [280] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.064 UTC [272] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.064 UTC [282] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.064 UTC [281] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.086 UTC [238] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.086 UTC [239] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.087 UTC [240] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.087 UTC [241] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.207 UTC [292] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.207 UTC [293] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.207 UTC [294] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.207 UTC [295] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.207 UTC [296] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.207 UTC [297] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [298] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [299] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [300] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [301] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [302] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [303] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [304] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [305] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [306] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [307] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [308] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [309] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [310] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.208 UTC [311] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [312] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [313] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [314] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [315] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [316] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [317] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [318] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [319] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [321] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [323] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [324] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [325] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [327] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.209 UTC [328] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.210 UTC [329] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.210 UTC [326] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.210 UTC [333] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.210 UTC [337] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.210 UTC [320] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.210 UTC [335] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.211 UTC [322] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.211 UTC [330] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.211 UTC [332] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.211 UTC [331] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.212 UTC [334] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.212 UTC [336] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.234 UTC [288] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.234 UTC [289] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.234 UTC [290] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.234 UTC [291] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.355 UTC [342] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.356 UTC [343] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.356 UTC [344] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.356 UTC [345] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.356 UTC [346] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.356 UTC [347] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [348] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [349] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [350] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [351] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [352] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [353] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [354] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [355] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [356] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [357] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [358] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [359] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.357 UTC [360] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [361] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [362] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [363] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [364] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [366] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [365] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [367] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [368] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [369] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [370] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.358 UTC [371] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.366 UTC [372] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.366 UTC [373] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.366 UTC [374] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.366 UTC [375] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [376] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [377] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [378] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [379] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [380] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [381] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [382] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [383] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [384] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.367 UTC [385] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.368 UTC [386] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.368 UTC [387] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.389 UTC [338] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.389 UTC [339] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.389 UTC [340] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.389 UTC [341] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.514 UTC [392] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.514 UTC [393] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.514 UTC [394] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.514 UTC [395] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [396] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [397] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [398] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [399] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [400] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [401] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [402] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [403] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.515 UTC [404] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [405] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [406] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [407] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [408] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [409] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [410] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [411] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [412] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [413] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [414] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [415] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [416] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [418] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [417] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [419] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.516 UTC [420] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [421] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [422] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [423] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [424] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [425] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [426] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [427] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [429] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [430] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [431] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [432] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [435] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [434] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.517 UTC [436] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.518 UTC [437] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.518 UTC [428] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.519 UTC [433] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.541 UTC [388] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.541 UTC [390] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.541 UTC [391] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.541 UTC [389] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.657 UTC [449] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.657 UTC [450] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.657 UTC [451] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.657 UTC [452] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.657 UTC [453] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [454] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [455] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [456] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [457] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [458] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [459] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [460] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [461] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [462] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [464] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [463] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [465] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [466] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.658 UTC [467] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [468] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [469] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [470] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [471] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [472] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [473] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [474] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [475] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [476] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [478] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [479] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [480] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [481] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [483] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.659 UTC [484] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.660 UTC [485] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.660 UTC [486] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.660 UTC [487] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.660 UTC [490] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.660 UTC [482] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.660 UTC [492] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.660 UTC [493] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.660 UTC [494] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.661 UTC [491] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.661 UTC [477] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.662 UTC [488] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.662 UTC [489] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.684 UTC [445] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.684 UTC [446] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.684 UTC [447] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.684 UTC [448] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.809 UTC [499] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.809 UTC [500] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.809 UTC [501] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.809 UTC [502] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.809 UTC [503] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [504] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [505] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [506] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [507] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [508] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [509] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [510] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [511] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [512] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [513] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [514] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [515] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [516] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.810 UTC [517] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [518] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [519] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [520] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [521] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [522] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [523] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [524] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [525] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [526] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [527] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [528] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [529] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [530] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [531] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [532] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.811 UTC [533] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.812 UTC [536] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.812 UTC [540] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.812 UTC [542] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.812 UTC [543] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.812 UTC [535] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.812 UTC [544] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.812 UTC [534] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.813 UTC [539] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.813 UTC [538] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.813 UTC [537] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.813 UTC [541] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.836 UTC [495] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.836 UTC [496] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.836 UTC [498] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.836 UTC [497] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.945 UTC [549] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.945 UTC [550] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.945 UTC [551] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.945 UTC [552] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.945 UTC [553] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.945 UTC [554] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.945 UTC [555] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [556] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [557] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [558] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [559] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [560] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [561] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [562] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [563] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [564] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [565] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [566] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [567] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [568] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.946 UTC [569] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [570] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [571] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [572] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [573] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [574] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [575] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [576] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [577] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [578] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [579] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [580] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [581] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [582] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [584] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.947 UTC [583] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.948 UTC [585] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.948 UTC [586] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.949 UTC [587] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.949 UTC [588] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.956 UTC [589] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.956 UTC [590] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.956 UTC [591] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.956 UTC [592] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.956 UTC [593] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.956 UTC [594] FATAL:  sorry, too many clients already
-db-1  | 2026-12-16 10:26:15.973 UTC [545] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.973 UTC [547] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.974 UTC [546] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:15.974 UTC [548] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
-db-1  | 2026-12-16 10:26:47.528 UTC [848] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.215 UTC [191] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.215 UTC [190] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.215 UTC [189] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.215 UTC [194] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.216 UTC [195] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.216 UTC [192] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.216 UTC [193] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.218 UTC [208] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.218 UTC [198] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.219 UTC [210] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.220 UTC [199] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.220 UTC [200] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.220 UTC [212] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.221 UTC [214] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.221 UTC [203] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.221 UTC [204] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.222 UTC [201] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.222 UTC [207] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.222 UTC [209] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.222 UTC [205] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.223 UTC [206] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.224 UTC [202] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.224 UTC [211] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.225 UTC [215] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.226 UTC [218] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.226 UTC [216] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.226 UTC [213] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.226 UTC [217] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.227 UTC [221] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.227 UTC [219] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.228 UTC [222] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.229 UTC [224] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.229 UTC [223] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.229 UTC [225] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.230 UTC [226] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.231 UTC [227] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.231 UTC [228] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.232 UTC [230] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.233 UTC [229] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.233 UTC [233] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.233 UTC [241] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.234 UTC [231] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.234 UTC [243] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.234 UTC [232] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.235 UTC [237] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.235 UTC [234] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.235 UTC [236] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.236 UTC [235] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.236 UTC [238] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.237 UTC [242] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.238 UTC [240] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.238 UTC [239] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.238 UTC [244] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.239 UTC [245] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.239 UTC [247] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.240 UTC [248] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.240 UTC [246] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.241 UTC [249] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.242 UTC [250] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.242 UTC [251] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.243 UTC [252] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.243 UTC [253] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.243 UTC [254] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.294 UTC [264] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.295 UTC [265] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.296 UTC [266] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.296 UTC [267] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.297 UTC [268] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.298 UTC [269] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.298 UTC [270] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.299 UTC [271] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.300 UTC [272] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.300 UTC [273] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.301 UTC [274] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.301 UTC [275] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.302 UTC [276] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.303 UTC [277] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.303 UTC [278] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.304 UTC [279] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.304 UTC [280] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.313 UTC [261] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.313 UTC [263] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.313 UTC [262] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.459 UTC [284] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.459 UTC [285] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.460 UTC [286] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.460 UTC [287] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.461 UTC [288] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.461 UTC [289] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.462 UTC [290] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.462 UTC [291] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.463 UTC [292] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.463 UTC [293] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.464 UTC [294] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.464 UTC [295] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.465 UTC [296] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.465 UTC [297] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.466 UTC [298] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.466 UTC [299] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.467 UTC [300] FATAL:  sorry, too many clients already
+db-1  | 2026-12-16 10:57:48.476 UTC [282] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.476 UTC [281] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:57:48.476 UTC [283] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+db-1  | 2026-12-16 10:58:21.198 UTC [546] FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
