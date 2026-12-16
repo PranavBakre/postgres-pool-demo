@@ -1,0 +1,24 @@
+{
+  "rate": 500,
+  "seconds": 30,
+  "ramp": false,
+  "vus": 500,
+  "copies": 10,
+  "hold": false,
+  "proxy": false,
+  "max_connections": 100,
+  "reserved": 3,
+  "snapshot_ms": 1797414848770,
+  "activity": {
+    "active": 2,
+    "idle": 95
+  },
+  "probe": "psql: error: connection to server at \"db\" (172.18.0.2), port 5432 failed: FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute",
+  "after_probe": "active|1\nidle|96",
+  "before_clients": 97,
+  "after_clients": 97,
+  "during": "1477|6.601111251861885|SELECT sum(amount) FROM orders WHERE customer = $1",
+  "calls": 3939,
+  "mean_ms": 6.416402150038091,
+  "query": "SELECT sum(amount) FROM orders WHERE customer = $1"
+}

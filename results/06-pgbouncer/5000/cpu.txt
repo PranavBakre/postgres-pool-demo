@@ -1,0 +1,13 @@
+pool-demo-app-1 13.86%
+pool-demo-app-10 12.49%
+pool-demo-app-2 12.85%
+pool-demo-app-3 12.05%
+pool-demo-app-4 12.52%
+pool-demo-app-5 13.24%
+pool-demo-app-6 12.21%
+pool-demo-app-7 12.51%
+pool-demo-app-8 12.74%
+pool-demo-app-9 13.02%
+pool-demo-db-1 589.94%
+pool-demo-payments-1 12.89%
+pool-demo-proxy-1 13.30%

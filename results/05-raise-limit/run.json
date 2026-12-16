@@ -1,0 +1,24 @@
+{
+  "rate": 500,
+  "seconds": 30,
+  "ramp": false,
+  "vus": 500,
+  "copies": 10,
+  "hold": false,
+  "proxy": false,
+  "max_connections": 600,
+  "reserved": 3,
+  "snapshot_ms": 1797414892027,
+  "activity": {
+    "active": 18,
+    "idle": 482
+  },
+  "backends": 500,
+  "rss_kib": 8126648,
+  "pss_kib": 662463,
+  "docker_stats": "805MiB / 31.34GiB",
+  "during": "8055|35.26714832402246|SELECT sum(amount) FROM orders WHERE customer = $1",
+  "calls": 15001,
+  "mean_ms": 24.979160156789586,
+  "query": "SELECT sum(amount) FROM orders WHERE customer = $1"
+}
