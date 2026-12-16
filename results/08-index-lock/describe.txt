@@ -1,0 +1,7 @@
+Table "public.users"
+  Column   |  Type   | Collation | Nullable | Default
+-----------+---------+-----------+----------+---------
+ email     | text    |           |          |
+ duplicate | boolean |           |          | false
+Indexes:
+    "broken" UNIQUE, btree (email) WHERE duplicate INVALID

@@ -1,0 +1,61 @@
+{
+  "ttl_ms": 2000,
+  "counts": {
+    "new": 2,
+    "saved": 1,
+    "expired": 2,
+    "reconciled": 1
+  },
+  "charges": {
+    "new": [
+      {
+        "id": 1,
+        "metadata": {
+          "order_id": "new"
+        },
+        "created": 1797415170987
+      },
+      {
+        "id": 2,
+        "metadata": {
+          "order_id": "new"
+        },
+        "created": 1797415171432
+      }
+    ],
+    "saved": [
+      {
+        "id": 3,
+        "metadata": {
+          "order_id": "saved"
+        },
+        "created": 1797415171454
+      }
+    ],
+    "expired": [
+      {
+        "id": 4,
+        "metadata": {
+          "order_id": "expired"
+        },
+        "created": 1797415171969
+      },
+      {
+        "id": 5,
+        "metadata": {
+          "order_id": "expired"
+        },
+        "created": 1797415174472
+      }
+    ],
+    "reconciled": [
+      {
+        "id": 6,
+        "metadata": {
+          "order_id": "reconciled"
+        },
+        "created": 1797415174484
+      }
+    ]
+  }
+}

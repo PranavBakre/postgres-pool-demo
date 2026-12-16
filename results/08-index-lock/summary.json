@@ -1,0 +1,38 @@
+{
+  "seed_rows": 6500002,
+  "builds": [
+    {
+      "mode": "plain",
+      "start": 1797415653877,
+      "end": 1797415682580,
+      "duration_ms": 28703,
+      "submitted": 1418,
+      "completed": 1,
+      "p50_ms": 14616,
+      "p99_ms": 28409,
+      "max_ms": 28683
+    },
+    {
+      "mode": "concurrent",
+      "start": 1797415684627,
+      "end": 1797415710186,
+      "duration_ms": 25559,
+      "submitted": 1263,
+      "completed": 1263,
+      "p50_ms": 3,
+      "p99_ms": 2836,
+      "max_ms": 3067
+    }
+  ],
+  "inside": {
+    "query": "CREATE INDEX CONCURRENTLY bad ON users(email)",
+    "message": "CREATE INDEX CONCURRENTLY cannot run inside a transaction block",
+    "code": "25001"
+  },
+  "invalid": {
+    "query": "CREATE UNIQUE INDEX CONCURRENTLY broken ON users(email) WHERE duplicate",
+    "message": "could not create unique index \"broken\"",
+    "code": "23505",
+    "detail": "Key (email)=(duplicate@example.org) is duplicated."
+  }
+}

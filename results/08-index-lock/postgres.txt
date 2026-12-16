@@ -1,0 +1,87 @@
+db-1  | The files belonging to this database system will be owned by user "postgres".
+db-1  | This user must also own the server process.
+db-1  |
+db-1  | The database cluster will be initialized with locale "en_US.utf8".
+db-1  | The default database encoding has accordingly been set to "UTF8".
+db-1  | The default text search configuration will be set to "english".
+db-1  |
+db-1  | Data page checksums are disabled.
+db-1  |
+db-1  | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+db-1  | creating subdirectories ... ok
+db-1  | selecting dynamic shared memory implementation ... posix
+db-1  | selecting default "max_connections" ... 100
+db-1  | selecting default "shared_buffers" ... 128MB
+db-1  | selecting default time zone ... Etc/UTC
+db-1  | creating configuration files ... ok
+db-1  | running bootstrap script ... ok
+db-1  | performing post-bootstrap initialization ... ok
+db-1  | syncing data to disk ... ok
+db-1  |
+db-1  |
+db-1  | Success. You can now start the database server using:
+db-1  |
+db-1  |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+db-1  |
+db-1  | initdb: warning: enabling "trust" authentication for local connections
+db-1  | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+db-1  | waiting for server to start....2026-12-16 10:07:10.931 UTC [54] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+db-1  | 2026-12-16 10:07:10.933 UTC [54] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1  | 2026-12-16 10:07:10.944 UTC [57] LOG:  database system was shut down at 2026-12-16 10:07:10 UTC
+db-1  | 2026-12-16 10:07:10.951 UTC [54] LOG:  database system is ready to accept connections
+db-1  |  done
+db-1  | server started
+db-1  |
+db-1  | /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/seed.sql
+db-1  | CREATE EXTENSION
+db-1  | CREATE ROLE
+db-1  | SELECT 65000
+db-1  | ANALYZE
+db-1  | GRANT
+db-1  | CREATE TABLE
+db-1  | GRANT
+db-1  |
+db-1  |
+db-1  | waiting for server to shut down....2026-12-16 10:07:11.250 UTC [54] LOG:  received fast shutdown request
+db-1  | 2026-12-16 10:07:11.255 UTC [54] LOG:  aborting any active transactions
+db-1  | 2026-12-16 10:07:11.258 UTC [54] LOG:  background worker "logical replication launcher" (PID 60) exited with exit code 1
+db-1  | 2026-12-16 10:07:11.258 UTC [55] LOG:  shutting down
+db-1  | 2026-12-16 10:07:11.261 UTC [55] LOG:  checkpoint starting: shutdown immediate
+db-1  | 2026-12-16 10:07:11.315 UTC [55] LOG:  checkpoint complete: wrote 459 buffers (2.8%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.011 s, sync=0.034 s, total=0.058 s; sync files=70, longest=0.013 s, average=0.001 s; distance=5114 kB, estimate=5114 kB; lsn=0/1A00048, redo lsn=0/1A00048
+db-1  | 2026-12-16 10:07:11.329 UTC [54] LOG:  database system is shut down
+db-1  |  done
+db-1  | server stopped
+db-1  |
+db-1  | PostgreSQL init process complete; ready for start up.
+db-1  |
+db-1  | 2026-12-16 10:07:11.390 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+db-1  | 2026-12-16 10:07:11.390 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1  | 2026-12-16 10:07:11.390 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1  | 2026-12-16 10:07:11.398 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1  | 2026-12-16 10:07:11.406 UTC [70] LOG:  database system was shut down at 2026-12-16 10:07:11 UTC
+db-1  | 2026-12-16 10:07:11.416 UTC [1] LOG:  database system is ready to accept connections
+db-1  | 2026-12-16 10:07:28.958 UTC [68] LOG:  checkpoints are occurring too frequently (17 seconds apart)
+db-1  | 2026-12-16 10:07:28.958 UTC [68] HINT:  Consider increasing the configuration parameter "max_wal_size".
+db-1  | 2026-12-16 10:07:28.958 UTC [68] LOG:  checkpoint starting: wal
+db-1  | 2026-12-16 10:07:32.541 UTC [94] LOG:  duration: 18937.505 ms  statement: CREATE TABLE users (email text, duplicate boolean DEFAULT false);
+db-1  | 	        INSERT INTO users SELECT md5(i::text) || '@example.org', false
+db-1  | 	        FROM generate_series(1,6500000) i;
+db-1  | 	        INSERT INTO users VALUES ('duplicate@example.org',true), ('duplicate@example.org',true);
+db-1  | 	        GRANT CREATE ON SCHEMA public TO app;
+db-1  | 	        ALTER TABLE users OWNER TO app
+db-1  | 2026-12-16 10:08:02.512 UTC [68] LOG:  checkpoint complete: wrote 945 buffers (5.8%); 0 WAL file(s) added, 1 removed, 32 recycled; write=29.689 s, sync=3.730 s, total=33.554 s; sync files=31, longest=3.672 s, average=0.121 s; distance=534334 kB, estimate=534334 kB; lsn=0/41434870, redo lsn=0/223CF930
+db-1  | 2026-12-16 10:08:02.578 UTC [219] LOG:  duration: 28700.771 ms  statement: CREATE INDEX  by_email ON users(email)
+db-1  | 2026-12-16 10:08:02.578 UTC [227] LOG:  duration: 28680.367 ms  parse <unnamed>: INSERT INTO users(email) VALUES ($1)
+db-1  | 2026-12-16 10:08:02.579 UTC [226] LOG:  duration: 28660.537 ms  parse <unnamed>: INSERT INTO users(email) VALUES ($1)
+db-1  | 2026-12-16 10:08:02.579 UTC [231] LOG:  duration: 28610.150 ms  parse <unnamed>: INSERT INTO users(email) VALUES ($1)
+db-1  | 2026-12-16 10:08:02.579 UTC [230] LOG:  duration: 28629.985 ms  parse <unnamed>: INSERT INTO users(email) VALUES ($1)
+db-1  | 2026-12-16 10:08:02.579 UTC [239] LOG:  duration: 28569.899 ms  parse <unnamed>: INSERT INTO users(email) VALUES ($1)
+db-1  | 2026-12-16 10:08:02.579 UTC [232] LOG:  duration: 28589.985 ms  parse <unnamed>: INSERT INTO users(email) VALUES ($1)
+db-1  | 2026-12-16 10:08:11.607 UTC [502] LOG:  skipping vacuum of "users" --- lock not available
+db-1  | 2026-12-16 10:08:20.053 UTC [68] LOG:  checkpoint starting: wal
+db-1  | 2026-12-16 10:08:30.185 UTC [219] LOG:  duration: 25557.662 ms  statement: CREATE INDEX CONCURRENTLY by_email ON users(email)
+db-1  | 2026-12-16 10:08:31.236 UTC [219] ERROR:  CREATE INDEX CONCURRENTLY cannot run inside a transaction block
+db-1  | 2026-12-16 10:08:31.236 UTC [219] STATEMENT:  CREATE INDEX CONCURRENTLY bad ON users(email)
+db-1  | 2026-12-16 10:08:31.551 UTC [219] ERROR:  could not create unique index "broken"
+db-1  | 2026-12-16 10:08:31.551 UTC [219] DETAIL:  Key (email)=(duplicate@example.org) is duplicated.
+db-1  | 2026-12-16 10:08:31.551 UTC [219] STATEMENT:  CREATE UNIQUE INDEX CONCURRENTLY broken ON users(email) WHERE duplicate
